@@ -9,29 +9,33 @@
 <link rel="stylesheet" href="style.css">
 <body id="top">
 <header>
-<div class="small line"><span>JPEG XL &nbsp; / &nbsp; Procedural prints</span><span>Vol. 01</span></div>
+<div class="small line"><span>Procedural prints</span>
+<div id="formats" role="group" aria-label="Image format" hidden>
+<button id="jxl" type="button">JPEG XL</button><button id="png" type="button">PNG</button>
+</div></div>
+<div id="notice" role="status"></div>
 <h1>The Weight <i>of Light</i></h1>
 <p><strong>1,300 bytes</strong> across 5 files. A standard decoder draws all 2,946,048 pixels.</p>
 </header>
 <nav aria-label="Jump to a print">
 <a href="#totality" style="--ratio: 800 / 800">
-<img src="totality.png" alt="">
+<picture><source type="image/jxl" srcset="totality.jxl"><img src="totality.png" alt=""></picture>
 <span><b>01</b> Totality <em>444 B</em></span></a>
 <a href="#loom" style="--ratio: 768 / 768">
-<img src="loom.png" alt="">
+<picture><source type="image/jxl" srcset="loom.jxl"><img src="loom.png" alt=""></picture>
 <span><b>02</b> Loom <em>45 B</em></span></a>
 <a href="#peridot" style="--ratio: 768 / 768">
-<img src="peridot.png" alt="">
+<picture><source type="image/jxl" srcset="peridot.jxl"><img src="peridot.png" alt=""></picture>
 <span><b>03</b> Peridot <em>86 B</em></span></a>
 <a href="#range" style="--ratio: 960 / 576">
-<img src="range.png" alt="">
+<picture><source type="image/jxl" srcset="range.jxl"><img src="range.png" alt=""></picture>
 <span><b>04</b> Folded Range <em>658 B</em></span></a>
 <a href="#spindrift" style="--ratio: 896 / 640">
-<img src="spindrift.png" alt="">
+<picture><source type="image/jxl" srcset="spindrift.jxl"><img src="spindrift.png" alt=""></picture>
 <span><b>05</b> Spindrift <em>67 B</em></span></a>
 </nav><main>
 <article id="totality">
-<a class="image" href="totality.png"><img src="totality.png" width="800" height="800" alt="A dark disk edged in white fire casts a broken reflection across a midnight sea."></a>
+<a class="image" href="totality.jxl"><picture><source type="image/jxl" srcset="totality.jxl"><img src="totality.png" width="800" height="800" alt="A dark disk edged in white fire casts a broken reflection across a midnight sea."></picture></a>
 <div class="caption">
 <div class="small line"><span>Plate 01</span><a href="#top">Index ↑</a></div>
 <h2>Totality</h2>
@@ -211,7 +215,7 @@ if x &gt; 32 - W -11
  e4 91 26 c1 0a 44 06 2c 81 64 c8 12
 </pre></details></div></article>
 <article id="loom">
-<a class="image" href="loom.png"><img src="loom.png" width="768" height="768" alt="A row of translucent rainbow folds crosses a band of dark diamonds."></a>
+<a class="image" href="loom.jxl"><picture><source type="image/jxl" srcset="loom.jxl"><img src="loom.png" width="768" height="768" alt="A row of translucent rainbow folds crosses a band of dark diamonds."></picture></a>
 <div class="caption">
 <div class="small line"><span>Plate 02</span><a href="#top">Index ↑</a></div>
 <h2>Loom</h2>
@@ -240,7 +244,7 @@ if y &gt; 0 - Select + 1
  40 1e 28 29 1e 9e 92 4d 58 98 0a 09 06
 </pre></details></div></article>
 <article id="peridot">
-<a class="image" href="peridot.png"><img src="peridot.png" width="768" height="768" alt="Lime facets and pink seams cut diagonally through a dark field."></a>
+<a class="image" href="peridot.jxl"><picture><source type="image/jxl" srcset="peridot.jxl"><img src="peridot.png" width="768" height="768" alt="Lime facets and pink seams cut diagonally through a dark field."></picture></a>
 <div class="caption">
 <div class="small line"><span>Plate 03</span><a href="#top">Index ↑</a></div>
 <h2>Peridot</h2>
@@ -283,7 +287,7 @@ if W &gt; 236 - Set 1
  03 00 44 06 2c 01
 </pre></details></div></article>
 <article id="range">
-<a class="image" href="range.png"><img src="range.png" width="960" height="576" alt="Three ranks of teal and apricot firs overlap a vermilion sun."></a>
+<a class="image" href="range.jxl"><picture><source type="image/jxl" srcset="range.jxl"><img src="range.png" width="960" height="576" alt="Three ranks of teal and apricot firs overlap a vermilion sun."></picture></a>
 <div class="caption">
 <div class="small line"><span>Plate 04</span><a href="#top">Index ↑</a></div>
 <h2>Folded Range</h2>
@@ -562,7 +566,7 @@ if x &gt; 428 - W -15
  5b 02
 </pre></details></div></article>
 <article id="spindrift">
-<a class="image" href="spindrift.png"><img src="spindrift.png" width="896" height="640" alt="Luminous blue ridges break into a lace of foam against black."></a>
+<a class="image" href="spindrift.jxl"><picture><source type="image/jxl" srcset="spindrift.jxl"><img src="spindrift.png" width="896" height="640" alt="Luminous blue ridges break into a lace of foam against black."></picture></a>
 <div class="caption">
 <div class="small line"><span>Plate 05</span><a href="#top">Index ↑</a></div>
 <h2>Spindrift</h2>
@@ -601,6 +605,46 @@ if W &gt; 207 - Set 1 - W 1
 <footer>
 <h2>How it works</h2>
 <p>Each file carries a decision tree. For every sample, the decoder follows its branches, predicts a value from nearby samples, then adds an offset. The residuals are all zero. A hidden channel lets the decoder keep intermediate values, such as a distance, without displaying them.</p>
-<p>Open any print for its full-size PNG. The download links give you the original JPEG XL and the text that compiled into it.</p>
-<div class="small line"><a href="provenance.json">r7-2bc594</a><a href="https://github.com/pmarreck/jpegxl_procedural_art">GitHub</a><a href="#top">Index ↑</a></div>
-</footer></body></html>
+<p>The gallery lets your browser decode the original JPEG XL files. Use the switch at the top to compare them with PNGs decoded by djxl. The download links always give you the original JPEG XL and its source.</p>
+<div class="small line"><a href="provenance.json">r8-be42e6</a><a href="https://github.com/pmarreck/jpegxl_procedural_art">GitHub</a><a href="#top">Index ↑</a></div>
+</footer>
+<script>
+const formats = document.getElementById('formats')
+const notice = document.getElementById('notice')
+const pictures = [...document.querySelectorAll('picture')]
+function selectFormat(jxl, message = '') {
+  for (const picture of pictures) {
+    const source = picture.querySelector('source')
+    const image = picture.querySelector('img')
+    source.media = jxl ? 'all' : 'not all'
+    const link = picture.closest('a.image')
+    if (link) link.href = jxl ? source.srcset : image.src
+  }
+  document.getElementById('jxl').setAttribute('aria-pressed', jxl)
+  document.getElementById('png').setAttribute('aria-pressed', !jxl)
+  notice.textContent = message
+}
+function fallback() {
+  selectFormat(false, 'This browser could not display every JPEG XL. Showing PNGs.')
+}
+for (const img of document.images) {
+  img.addEventListener('error', () => {
+    if (img.currentSrc.endsWith('.jxl')) fallback()
+  })
+}
+window.addEventListener('load', () => {
+  const images = [...document.images]
+  if (images.every(img => img.naturalWidth && img.currentSrc.endsWith('.jxl'))) selectFormat(true)
+  else fallback()
+  formats.hidden = false
+})
+formats.addEventListener('click', event => {
+  if (event.target.id === 'png') selectFormat(false)
+  if (event.target.id === 'jxl') {
+    // An explicit request tries the files even if MIME support was not advertised.
+    for (const source of document.querySelectorAll('source')) source.removeAttribute('type')
+    selectFormat(true)
+  }
+})
+</script>
+</body></html>
