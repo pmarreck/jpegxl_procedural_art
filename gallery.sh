@@ -49,6 +49,10 @@ cat <<HTML
 <html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Weight of Light · JPEG XL</title>
+<meta name="description" content="Five original JPEG XL prints in $total bytes. See the pictures, edit their prediction trees and inspect every byte.">
+<meta property="og:title" content="The Weight of Light">
+<meta property="og:image" content="https://pmarreck.github.io/jpegxl_procedural_art/range.png">
+<meta property="og:image:alt" content="${descriptions[range]}">
 <link rel="stylesheet" href="style.css">
 <body id="top">
 <header>
@@ -100,6 +104,6 @@ cat <<HTML
 <h2>How it works</h2>
 <p>Each file carries a decision tree. For every sample, the decoder follows its branches, predicts a value from nearby samples, then adds an offset. The residuals are all zero. A hidden channel lets the decoder keep intermediate values, such as a distance, without displaying them.</p>
 <p>Open any print for its full-size PNG. The download links give you the original JPEG XL and the text that compiled into it.</p>
-<div class="small line"><a href="provenance.json">$revision</a><a href="#top">Index ↑</a></div>
+<div class="small line"><a href="provenance.json">$revision</a><a href="https://github.com/pmarreck/jpegxl_procedural_art">GitHub</a><a href="#top">Index ↑</a></div>
 </footer></body></html>
 HTML

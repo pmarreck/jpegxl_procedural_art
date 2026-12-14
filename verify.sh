@@ -5,6 +5,7 @@ fail() { echo "$*" >&2; exit 1; }
 count=0
 index="$prints/index.html"
 [[ -s $index && -s $prints/style.css && -s $prints/provenance.json ]] || fail "Incomplete gallery"
+grep -Fq 'href="https://github.com/pmarreck/jpegxl_procedural_art"' "$index" || fail "Missing source repository link"
 declare -A seen
 while read -r name width height bytes digest; do
   [[ $name =~ ^[a-z][a-z0-9-]*$ && ! -v seen[$name] ]] || fail "Invalid or duplicate plate $name"

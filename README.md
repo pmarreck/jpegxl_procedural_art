@@ -1,13 +1,17 @@
 # The Weight of Light
 
+**[Open the gallery on GitHub Pages](https://pmarreck.github.io/jpegxl_procedural_art/)**
+
 Five procedural JPEG XL prints. Together they take **1,300 bytes** and
 decode to **2,946,048 pixels**. A text file supplies each image's prediction
 rules. The only input to the viewer is a standard JPEG XL file.
 
-## See the collection
+[![Folded Range, twenty firs beneath a vermilion sun](https://pmarreck.github.io/jpegxl_procedural_art/range.png)](https://pmarreck.github.io/jpegxl_procedural_art/#range)
+
+## View offline
 
 From a Git checkout with Nix and flakes enabled, run `./build` (or `nix build`).
-Open [result/index.html](result/index.html) in a browser. The gallery works
+Open `result/index.html` in a browser. The gallery works
 offline. Each print links to a full-size PNG, the standalone JXL, and the
 editable tree. Expand the two panels below a print to see the source and every
 byte in the JXL. The PNGs come straight from `djxl`.
@@ -48,3 +52,11 @@ updating its reference record. Stage new inputs so the Git-backed flake sees the
 The build was exercised on Linux amd64. The flake also evaluates for Linux
 arm64 and macOS arm64. The gallery's provenance file records the source
 revision for a clean build on the primary branch.
+
+## Publishing
+
+GitHub Pages serves the `/docs` directory of the `gh-pages` branch. Each
+publication is a snapshot of a tested `yolo` build. The live
+[provenance file](https://pmarreck.github.io/jpegxl_procedural_art/provenance.json)
+identifies the source commit. Pushing changes to `yolo` alone leaves the
+published gallery in place.
