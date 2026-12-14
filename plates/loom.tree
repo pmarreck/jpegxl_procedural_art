@@ -1,0 +1,12 @@
+/* Loom
+   Blue and green take opposite diagonals at the same red threshold.
+   Select carries the sawtooth down until the reset wave catches it. */
+Width 768 Height 768 Bitdepth 8
+if c > 1
+  if PPrev > 150 - NE + 3 - NW - 2
+if c > 0
+  if Prev > 150 - NW + 2 - NE - 1
+if N > 248 - Set 6
+if W > 248 - Set 6
+if y > 0 - Select + 1
+- W + 5

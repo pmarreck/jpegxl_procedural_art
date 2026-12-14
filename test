@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+cd "$(dirname "$0")" || exit 1
+# Realize dependencies once. Force a fresh sandboxed execution even on a cache hit.
+echo 'Preparing plates and verification environment' >&2
+time nix build --no-link -L .#verify || exit 1
+echo 'Rechecking against fresh encodes and decodes' >&2
+time nix build --no-link -L --rebuild .#verify
