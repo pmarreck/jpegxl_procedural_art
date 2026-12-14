@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Weight of Light · JPEG XL</title>
+<meta name="description" content="Five original JPEG XL prints in 1,300 bytes. See the pictures, edit their prediction trees and inspect every byte.">
+<meta property="og:title" content="The Weight of Light">
+<meta property="og:image" content="https://pmarreck.github.io/jpegxl_procedural_art/range.png">
+<meta property="og:image:alt" content="Three ranks of teal and apricot firs overlap a vermilion sun.">
+<link rel="stylesheet" href="style.css">
+<body id="top">
+<header>
+<div class="small line"><span>JPEG XL &nbsp; / &nbsp; Procedural prints</span><span>Vol. 01</span></div>
+<h1>The Weight <i>of Light</i></h1>
+<p><strong>1,300 bytes</strong> across 5 files. A standard decoder draws all 2,946,048 pixels.</p>
+</header>
+<nav aria-label="Jump to a print">
+<a href="#totality" style="--ratio: 800 / 800">
+<img src="totality.png" alt="">
+<span><b>01</b> Totality <em>444 B</em></span></a>
+<a href="#loom" style="--ratio: 768 / 768">
+<img src="loom.png" alt="">
+<span><b>02</b> Loom <em>45 B</em></span></a>
+<a href="#peridot" style="--ratio: 768 / 768">
+<img src="peridot.png" alt="">
+<span><b>03</b> Peridot <em>86 B</em></span></a>
+<a href="#range" style="--ratio: 960 / 576">
+<img src="range.png" alt="">
+<span><b>04</b> Folded Range <em>658 B</em></span></a>
+<a href="#spindrift" style="--ratio: 896 / 640">
+<img src="spindrift.png" alt="">
+<span><b>05</b> Spindrift <em>67 B</em></span></a>
+</nav><main>
+<article id="totality">
+<a class="image" href="totality.png"><img src="totality.png" width="800" height="800" alt="A dark disk edged in white fire casts a broken reflection across a midnight sea."></a>
+<div class="caption">
+<div class="small line"><span>Plate 01</span><a href="#top">Index ↑</a></div>
+<h2>Totality</h2>
+<div class="spec"><strong>444 bytes</strong> &nbsp; 800 × 800 px</div>
+<p>The sea begins at row 451. There the decoder stops measuring the curve of the eclipse and carries its width straight down the water. The same rule that breaks the reflection into ripples scatters stars across the sky.</p>
+<div class="links"><a download href="totality.jxl">Save JXL ↓</a><a download href="totality.tree">Source ↓</a></div>
+<a class="preview" href="totality.png">PNG preview · 122968 bytes</a>
+</div>
+<div class="notes">
+<details><summary>Prediction tree</summary><pre>
+/* Totality
+   c0 measures distance. c1 drives both water and stars.
+   Below row 450 each color tests wave height, then distance.
+   Above it the halo uses distance alone and rare prediction errors light stars. */
+Width 800 Height 800 Bitdepth 8 HiddenChannel 2
+
+/* Blue */
+if c &gt; 3
+  if y &gt; 450
+    if Prev3 &gt; 216
+      if Prev4 &gt; 1020 - Set 102 if Prev4 &gt; 269 - Set 124 - Set 53
+    if Prev3 &gt; 200
+      if Prev4 &gt; 815 - Set 88 if Prev4 &gt; 381 - Set 68 - Set 55
+    if Prev3 &gt; 160
+      if Prev4 &gt; 722 - Set 68 if Prev4 &gt; 476 - Set 62 - Set 45
+    if Prev3 &gt; 95 - Set 82
+    if Prev3 &gt; 35 - Set 61
+    - Set 35
+  if Prev4 &gt; 1450
+    if Prev3AbsErr &gt; 251 - Set 146 - Set 38
+  if Prev4 &gt; 1200 - Set 57
+  if Prev4 &gt; 1000 - Set 64
+  if Prev4 &gt; 841 - Set 67
+  if Prev4 &gt; 833 - Set 84
+  if Prev4 &gt; 760 - Set 69
+  if Prev4 &gt; 696 - Set 77
+  if Prev4 &gt; 653 - Set 65
+  if Prev4 &gt; 626 - Set 36
+  if Prev4 &gt; 600 - Set 52
+  if Prev4 &gt; 558 - Set 157
+  if Prev4 &gt; 514 - Set 217
+  - Set 29
+
+/* Green */
+if c &gt; 2
+  if y &gt; 450
+    if Prev2 &gt; 216
+      if Prev3 &gt; 1020 - Set 63 if Prev3 &gt; 269 - Set 215 - Set 90
+    if Prev2 &gt; 200
+      if Prev3 &gt; 815 - Set 51 if Prev3 &gt; 381 - Set 120 - Set 37
+    if Prev2 &gt; 160
+      if Prev3 &gt; 722 - Set 33 if Prev3 &gt; 476 - Set 68 - Set 17
+    if Prev2 &gt; 95 - Set 45
+    if Prev2 &gt; 35 - Set 27
+    - Set 12
+  if Prev3 &gt; 1450
+    if Prev2AbsErr &gt; 251 - Set 205 - Set 14
+  if Prev3 &gt; 1200 - Set 25
+  if Prev3 &gt; 1000 - Set 28
+  if Prev3 &gt; 841 - Set 33
+  if Prev3 &gt; 833 - Set 172
+  if Prev3 &gt; 760 - Set 35
+  if Prev3 &gt; 696 - Set 43
+  if Prev3 &gt; 653 - Set 54
+  if Prev3 &gt; 626 - Set 64
+  if Prev3 &gt; 600 - Set 122
+  if Prev3 &gt; 558 - Set 243
+  if Prev3 &gt; 514 - Set 252
+  - Set 10
+
+/* Red */
+if c &gt; 1
+  if y &gt; 450
+    if Prev1 &gt; 216
+      if Prev2 &gt; 1020 - Set 48 if Prev2 &gt; 269 - Set 255 - Set 246
+    if Prev1 &gt; 200
+      if Prev2 &gt; 815 - Set 36 if Prev2 &gt; 381 - Set 251 - Set 103
+    if Prev1 &gt; 160
+      if Prev2 &gt; 722 - Set 20 if Prev2 &gt; 476 - Set 210 - Set 19
+    if Prev1 &gt; 95 - Set 27
+    if Prev1 &gt; 35 - Set 14
+    - Set 6
+  if Prev2 &gt; 1450
+    if Prev1AbsErr &gt; 251 - Set 250 - Set 8
+  if Prev2 &gt; 1200 - Set 21
+  if Prev2 &gt; 1000 - Set 32
+  if Prev2 &gt; 841 - Set 49
+  if Prev2 &gt; 833 - Set 253
+  if Prev2 &gt; 760 - Set 88
+  if Prev2 &gt; 696 - Set 142
+  if Prev2 &gt; 653 - Set 196
+  if Prev2 &gt; 626 - Set 235
+  if Prev2 &gt; 514 - Set 255
+  - Set 8
+
+/* Slow the waves in two steps toward the viewer. */
+if c &gt; 0
+  if W &gt; 240 - Set 0
+  if N &gt; 210 - W - 4
+  if y &gt; 620 - Weighted + 1
+  if y &gt; 510 - Weighted + 2
+  - Weighted + 4
+
+/* Freeze the radial field at the horizon. */
+if y &gt; 450 - N 0
+if y &gt; 0
+  if y &gt; 432 - N 4
+  if y &gt; 400 - N 3
+  if y &gt; 368 - N 2
+  if y &gt; 336 - N 1
+  if y &gt; 304 - N 0
+  if y &gt; 272 - N -1
+if y &gt; 240 - N -2
+if y &gt; 208 - N -3
+if y &gt; 176 - N -4
+if y &gt; 144 - N -5
+if y &gt; 112 - N -6
+if y &gt; 80 - N -7
+if y &gt; 48 - N -8
+if y &gt; 16 - N -9
+- N -10
+if x &gt; 0
+  if x &gt; 768 - W 12
+  if x &gt; 736 - W 11
+  if x &gt; 704 - W 10
+  if x &gt; 672 - W 9
+  if x &gt; 640 - W 8
+  if x &gt; 608 - W 7
+  if x &gt; 576 - W 6
+  if x &gt; 544 - W 5
+  if x &gt; 512 - W 4
+  if x &gt; 480 - W 3
+  if x &gt; 448 - W 2
+  if x &gt; 416 - W 1
+  if x &gt; 384 - W 0
+  if x &gt; 352 - W -1
+if x &gt; 320 - W -2
+if x &gt; 288 - W -3
+if x &gt; 256 - W -4
+if x &gt; 224 - W -5
+if x &gt; 192 - W -6
+if x &gt; 160 - W -7
+if x &gt; 128 - W -8
+if x &gt; 96 - W -9
+if x &gt; 64 - W -10
+if x &gt; 32 - W -11
+- W -12
+- Set 4100
+</pre></details><details><summary>Entire JXL in hex</summary><pre>
+ ff 0a fa 18 01 05 3a 80 0e 90 08 60 00 01 00 ac
+ 06 3b a2 91 10 2d 45 22 20 a9 91 51 31 88 b1 d1
+ 11 31 8c 81 68 64 41 d1 88 f1 2e 06 0b 30 46 1c
+ 1d 00 62 a3 89 55 d5 3a 28 22 22 22 06 0b 16 47
+ e0 19 80 01 c1 c2 03 d2 60 1f 56 ab 26 2c 11 98
+ 3f c4 2d a4 3d c9 7a 58 62 19 e8 a8 26 bc 86 6a
+ 6e f8 b2 25 18 48 62 f2 fd 72 f4 f8 bf cc 41 de
+ 4b cb 80 05 b6 6a 19 18 70 e1 d9 4b be 62 e5 9d
+ fb 4a f3 01 45 af 93 7e 0d 56 1c 5e 06 35 ab ab
+ 9c d0 e7 bf 27 0c 69 af b1 17 16 fb 50 a9 8c 02
+ 21 9f 7a 89 dc d2 8b b1 31 0c 1a 0d 75 d5 a6 be
+ 61 6c d2 7e 7f ff 2c 29 dc 00 8c f0 25 90 5e 34
+ 04 15 bd 8a 7a 36 b0 15 d0 be dd dd f5 41 c5 f7
+ d8 81 97 80 9b ba ac 1d 61 dd 53 d0 bf 9d c0 8d
+ ef 2b 4d 5e c9 07 26 3d 27 e4 cf a0 03 24 c0 0a
+ 40 02 28 e2 52 c1 27 62 ad 2b c8 82 6f 1f 9f 70
+ 52 ee b0 9c 35 22 be fa a0 d5 cc a5 e4 34 1c 29
+ 75 c0 35 1b 8d 3b 3f b8 a4 a3 35 6c fb f1 7d 44
+ 80 12 23 1e b0 c0 cf b9 9c a5 11 b6 bd 16 97 a2
+ 1d 8c 40 a1 3f 91 58 2c 39 5b ce 8e 8d 3c a8 21
+ 22 3d 0c 88 76 01 24 5e c1 42 2c 07 43 13 6e ac
+ 0f 30 9d 02 98 b2 74 2e d6 2f 03 05 64 87 42 07
+ d2 04 9c ed b9 d5 79 01 7f 50 49 80 c9 b2 09 82
+ af 71 8f 90 38 af 00 38 09 00 af ee 00 1e d6 11
+ e4 ce 19 58 06 63 88 b1 12 74 6e 48 90 14 06 84
+ 29 46 ce 42 c0 80 4a 43 40 28 25 01 04 33 04 a7
+ 32 02 ec 28 05 e4 e0 31 60 70 ce 0f c0 e2 69 00
+ e4 91 26 c1 0a 44 06 2c 81 64 c8 12
+</pre></details></div></article>
+<article id="loom">
+<a class="image" href="loom.png"><img src="loom.png" width="768" height="768" alt="A row of translucent rainbow folds crosses a band of dark diamonds."></a>
+<div class="caption">
+<div class="small line"><span>Plate 02</span><a href="#top">Index ↑</a></div>
+<h2>Loom</h2>
+<div class="spec"><strong>45 bytes</strong> &nbsp; 768 × 768 px</div>
+<p>Red rises in steps of five along the top edge. Below it, the Select predictor chooses between two neighbors. Whenever red passes 150, green and blue exchange diagonals.</p>
+<div class="links"><a download href="loom.jxl">Save JXL ↓</a><a download href="loom.tree">Source ↓</a></div>
+<a class="preview" href="loom.png">PNG preview · 71873 bytes</a>
+</div>
+<div class="notes">
+<details><summary>Prediction tree</summary><pre>
+/* Loom
+   Blue and green take opposite diagonals at the same red threshold.
+   Select carries the sawtooth down until the reset wave catches it. */
+Width 768 Height 768 Bitdepth 8
+if c &gt; 1
+  if PPrev &gt; 150 - NE + 3 - NW - 2
+if c &gt; 0
+  if Prev &gt; 150 - NW + 2 - NE - 1
+if N &gt; 248 - Set 6
+if W &gt; 248 - Set 6
+if y &gt; 0 - Select + 1
+- W + 5
+</pre></details><details><summary>Entire JXL in hex</summary><pre>
+ ff 0a fa 17 01 91 08 06 01 00 84 00 4b 38 41 bc
+ 8d 5f 65 d6 d9 b3 0c 39 a2 d8 9c 3c 4b 7e 78 45
+ 40 1e 28 29 1e 9e 92 4d 58 98 0a 09 06
+</pre></details></div></article>
+<article id="peridot">
+<a class="image" href="peridot.png"><img src="peridot.png" width="768" height="768" alt="Lime facets and pink seams cut diagonally through a dark field."></a>
+<div class="caption">
+<div class="small line"><span>Plate 03</span><a href="#top">Index ↑</a></div>
+<h2>Peridot</h2>
+<div class="spec"><strong>86 bytes</strong> &nbsp; 768 × 768 px</div>
+<p>Three color ramps enter from the top and both sides. A hidden counter tells each one when to turn. A reversible color transform gives the facets their acid green.</p>
+<div class="links"><a download href="peridot.jxl">Save JXL ↓</a><a download href="peridot.tree">Source ↓</a></div>
+<a class="preview" href="peridot.png">PNG preview · 494183 bytes</a>
+</div>
+<div class="notes">
+<details><summary>Prediction tree</summary><pre>
+/* Peridot
+   A clock in c0 tells three ramps when to turn. Feed fresh ramps
+   in at both edges and let the reversible color transform mix them. */
+Width 768 Height 768 Bitdepth 8 HiddenChannel 1 RCT 6
+if c &gt; 0
+ if y &gt; 0
+  if x &gt; 0
+   if x &gt; 766
+    if N &gt; 243 - Set 0 - N 7
+   if c &gt; 2
+    if Prev3 &gt; 140 - NE 0 - NW 0
+   if c &gt; 1
+    if Prev2 &gt; 100 - NW 0 - NE 0
+   if Prev &gt; 97 - NE 0 - NW 0
+  if N &gt; 243 - Set 0 - N 7
+ if W &gt; 210 - Set -40
+ if c &gt; 2 - W 1
+ if c &gt; 1 - W 2
+ - W 7
+if N &gt; 245 - Set 1
+if y &gt; 0 - N 2
+if W &gt; 236 - Set 1
+- W 1
+</pre></details><details><summary>Entire JXL in hex</summary><pre>
+ ff 0a fa 17 01 a3 03 24 08 18 10 00 20 01 0b 80
+ 0b 6c b8 91 72 64 2f 9b 04 80 45 f0 d5 71 fa 07
+ 29 00 c5 f0 57 f8 ba f9 e3 df 05 2a fe 81 bd f9
+ 74 08 e4 35 cc 20 0a b0 3e 48 bf ac ec 10 18 fa
+ cb b1 17 fd 30 5d 41 a4 08 af 0a 31 a0 c6 90 60
+ 03 00 44 06 2c 01
+</pre></details></div></article>
+<article id="range">
+<a class="image" href="range.png"><img src="range.png" width="960" height="576" alt="Three ranks of teal and apricot firs overlap a vermilion sun."></a>
+<div class="caption">
+<div class="small line"><span>Plate 04</span><a href="#top">Index ↑</a></div>
+<h2>Folded Range</h2>
+<div class="spec"><strong>658 bytes</strong> &nbsp; 960 × 576 px</div>
+<p>Twenty negative numbers mark the treetops. Each counts up to −1, then becomes a trunk. As the trunk grows, it lends its height to the branches. Each diagonal step spends a little of that height.</p>
+<div class="links"><a download href="range.jxl">Save JXL ↓</a><a download href="range.tree">Source ↓</a></div>
+<a class="preview" href="range.png">PNG preview · 134065 bytes</a>
+</div>
+<div class="notes">
+<details><summary>Prediction tree</summary><pre>
+/* Folded Range
+   c0 holds the sun. c1, c2 and c3 grow independent stands of trees.
+   Test the nearest stand first in each color, then look farther back. */
+Width 960 Height 576 Bitdepth 8 HiddenChannel 4
+
+/* Blue */
+if c &gt; 5
+  if Prev3 &gt; 445 - Set 58
+  if Prev3 &gt; 330 - Set 156
+  if Prev3 &gt; 247 - Set 124
+  if Prev3 &gt; 170 - Set 104
+  if Prev3 &gt; 98 - Set 99
+  if Prev3 &gt; 39 - Set 71
+  if Prev3 &gt; 1 - Set 49
+  if Prev4 &gt; 330 - Set 122
+  if Prev4 &gt; 160 - Set 156
+  if Prev4 &gt; 69 - Set 146
+  if Prev4 &gt; 2 - Set 125
+  if Prev5 &gt; 173 - Set 144
+  if Prev5 &gt; 79 - Set 116
+  if Prev5 &gt; 2 - Set 102
+  if Prev6 &gt; 1070 - Set 208
+  - Set 29
+
+/* Green */
+if c &gt; 4
+  if Prev2 &gt; 445 - Set 39
+  if Prev2 &gt; 330 - Set 193
+  if Prev2 &gt; 247 - Set 140
+  if Prev2 &gt; 170 - Set 103
+  if Prev2 &gt; 98 - Set 87
+  if Prev2 &gt; 39 - Set 56
+  if Prev2 &gt; 1 - Set 32
+  if Prev3 &gt; 330 - Set 135
+  if Prev3 &gt; 160 - Set 207
+  if Prev3 &gt; 69 - Set 176
+  if Prev3 &gt; 2 - Set 133
+  if Prev4 &gt; 173 - Set 215
+  if Prev4 &gt; 79 - Set 185
+  if Prev4 &gt; 2 - Set 152
+  if Prev5 &gt; 1070 - Set 237
+  - Set 63
+
+/* Red */
+if c &gt; 3
+  if Prev1 &gt; 445 - Set 7
+  if Prev1 &gt; 330 - Set 136
+  if Prev1 &gt; 247 - Set 59
+  if Prev1 &gt; 170 - Set 20
+  if Prev1 &gt; 98 - Set 19
+  if Prev1 &gt; 39 - Set 11
+  if Prev1 &gt; 1 - Set 6
+  if Prev2 &gt; 330 - Set 72
+  if Prev2 &gt; 160 - Set 181
+  if Prev2 &gt; 69 - Set 119
+  if Prev2 &gt; 2 - Set 53
+  if Prev3 &gt; 173 - Set 252
+  if Prev3 &gt; 79 - Set 246
+  if Prev3 &gt; 2 - Set 241
+  if Prev4 &gt; 1070 - Set 255
+  - Set 238
+
+/* Near stand. A negative seed counts up to -1 and becomes a trunk.
+   Trunks gain 1 per row. Branches spend that height as they spread. */
+if c &gt; 2
+  if y &gt; 0
+    if N &gt; -1
+      if N &gt; 999 - N 1
+      if N &gt; 6 - N - 6
+      if NW-N &gt; 980 - NW - 960
+      if N-NE &gt; -980
+       if NW-N &gt; 18 - NW - 2
+       if N-NE &gt; -18 - Set 0 - NE - 2
+      - NE - 960
+    if N &gt; -2 - Set 1000 - N 1
+
+  /* First row. Each seed stores -(treetop row). */
+  if x &gt; 882 - Set 0
+  if x &gt; 881 - Set -140
+  if x &gt; 762 - Set 0
+  if x &gt; 761 - Set -256
+  if x &gt; 331 - Set 0
+  if x &gt; 330 - Set -276
+  if x &gt; 201 - Set 0
+  if x &gt; 200 - Set -44
+  if x &gt; 43 - Set 0
+  if x &gt; 42 - Set -116
+  - Set 0
+
+/* Middle stand. A negative seed counts up to -1 and becomes a trunk.
+   Trunks gain 1 per row. Branches spend that height as they spread. */
+if c &gt; 1
+  if y &gt; 0
+    if N &gt; -1
+      if N &gt; 999 - N 1
+      if N &gt; 8 - N - 8
+      if NW-N &gt; 980 - NW - 960
+      if N-NE &gt; -980
+       if NW-N &gt; 25 - NW - 3
+       if N-NE &gt; -25 - Set 0 - NE - 3
+      - NE - 960
+    if N &gt; -2 - Set 1000 - N 1
+
+  /* First row. Each seed stores -(treetop row). */
+  if x &gt; 951 - Set 0
+  if x &gt; 950 - Set -72
+  if x &gt; 811 - Set 0
+  if x &gt; 810 - Set -199
+  if x &gt; 612 - Set 0
+  if x &gt; 611 - Set -323
+  if x &gt; 509 - Set 0
+  if x &gt; 508 - Set -268
+  if x &gt; 396 - Set 0
+  if x &gt; 395 - Set -206
+  if x &gt; 275 - Set 0
+  if x &gt; 274 - Set -198
+  if x &gt; 85 - Set 0
+  if x &gt; 84 - Set -238
+  - Set 0
+
+/* Far stand. A negative seed counts up to -1 and becomes a trunk.
+   Trunks gain 1 per row. Branches spend that height as they spread. */
+if c &gt; 0
+  if y &gt; 0
+    if N &gt; -1
+      if N &gt; 999 - N 1
+      if N &gt; 8 - N - 8
+      if NW-N &gt; 980 - NW - 960
+      if N-NE &gt; -980
+       if NW-N &gt; 18 - NW - 3
+       if N-NE &gt; -18 - Set 0 - NE - 3
+      - NE - 960
+    if N &gt; -2 - Set 1000 - N 1
+
+  /* First row. Each seed stores -(treetop row). */
+  if x &gt; 919 - Set 0
+  if x &gt; 918 - Set -131
+  if x &gt; 780 - Set 0
+  if x &gt; 779 - Set -158
+  if x &gt; 675 - Set 0
+  if x &gt; 674 - Set -213
+  if x &gt; 568 - Set 0
+  if x &gt; 567 - Set -345
+  if x &gt; 479 - Set 0
+  if x &gt; 478 - Set -288
+  if x &gt; 310 - Set 0
+  if x &gt; 309 - Set -153
+  if x &gt; 125 - Set 0
+  if x &gt; 124 - Set -85
+  if x &gt; 15 - Set 0
+  if x &gt; 14 - Set -156
+  - Set 0
+
+/* Sun. Integrate a stepped slope along row zero, then down each column. */
+if y &gt; 0
+  if y &gt; 367 - N 16
+  if y &gt; 357 - N 15
+  if y &gt; 347 - N 14
+  if y &gt; 337 - N 13
+  if y &gt; 327 - N 12
+  if y &gt; 317 - N 11
+  if y &gt; 307 - N 10
+  if y &gt; 297 - N 9
+  if y &gt; 287 - N 8
+  if y &gt; 277 - N 7
+  if y &gt; 267 - N 6
+  if y &gt; 257 - N 5
+  if y &gt; 247 - N 4
+  if y &gt; 237 - N 3
+  if y &gt; 227 - N 2
+  if y &gt; 217 - N 1
+  if y &gt; 207 - N 0
+  if y &gt; 197 - N -1
+if y &gt; 187 - N -2
+if y &gt; 177 - N -3
+if y &gt; 167 - N -4
+if y &gt; 157 - N -5
+if y &gt; 147 - N -6
+if y &gt; 137 - N -7
+if y &gt; 127 - N -8
+if y &gt; 117 - N -9
+if y &gt; 107 - N -10
+if y &gt; 97 - N -11
+if y &gt; 87 - N -12
+if y &gt; 77 - N -13
+if y &gt; 67 - N -14
+if y &gt; 57 - N -15
+- N -16
+if x &gt; 0
+  if x &gt; 738 - W 16
+  if x &gt; 728 - W 15
+  if x &gt; 718 - W 14
+  if x &gt; 708 - W 13
+  if x &gt; 698 - W 12
+  if x &gt; 688 - W 11
+  if x &gt; 678 - W 10
+  if x &gt; 668 - W 9
+  if x &gt; 658 - W 8
+  if x &gt; 648 - W 7
+  if x &gt; 638 - W 6
+  if x &gt; 628 - W 5
+  if x &gt; 618 - W 4
+  if x &gt; 608 - W 3
+  if x &gt; 598 - W 2
+  if x &gt; 588 - W 1
+  if x &gt; 578 - W 0
+  if x &gt; 568 - W -1
+if x &gt; 558 - W -2
+if x &gt; 548 - W -3
+if x &gt; 538 - W -4
+if x &gt; 528 - W -5
+if x &gt; 518 - W -6
+if x &gt; 508 - W -7
+if x &gt; 498 - W -8
+if x &gt; 488 - W -9
+if x &gt; 478 - W -10
+if x &gt; 468 - W -11
+if x &gt; 458 - W -12
+if x &gt; 448 - W -13
+if x &gt; 438 - W -14
+if x &gt; 428 - W -15
+- W -16
+- Set 10160
+</pre></details><details><summary>Entire JXL in hex</summary><pre>
+ ff 0a fa 11 e8 77 80 0a 1d 40 07 d0 01 74 80 04
+ 08 00 06 00 01 00 e8 09 2b c9 43 b4 9c 81 54 ab
+ 6a 5b bb ec 99 28 14 96 31 e8 68 22 14 81 18 1b
+ 63 8c 52 8c 31 3a c6 e8 18 a3 44 19 22 8c 31 c6
+ 36 a6 d0 58 0e 9d 33 e8 a5 2e 46 53 9a 66 dc cb
+ 01 90 e3 4e f0 7d 2a 49 84 ec 05 f8 cb 53 05 01
+ 50 de 5f e6 a2 64 17 81 4a 96 11 19 55 1f 68 08
+ 77 50 38 b9 ba 70 65 6b a3 93 92 77 16 bb 92 37
+ d5 f9 dd a8 d2 fe b8 b3 4e b7 c1 26 0e 76 f1 d7
+ 61 f9 43 48 ab 45 82 5a d1 5b 2a 2c f4 29 39 9f
+ 3f 01 b1 0d ce 7a f9 cd 0c 26 36 75 56 c2 8d ea
+ 06 58 e1 69 cf 95 3a 73 52 be ae 23 a0 b7 e6 39
+ 56 be 39 9f 7f 50 b4 3c bb 06 65 e2 68 10 61 8f
+ 3e 97 12 04 90 81 28 8d 53 fd ef 40 d5 e9 7f 87
+ 86 a5 03 5f a9 ab ec 69 16 89 06 7a 0b 27 01 c3
+ 53 b5 6f 95 3a 01 36 ce 51 e9 e2 00 d4 30 62 a5
+ b7 0a 31 18 ff ad 24 a9 fd 7b b8 72 ba 91 0c ea
+ c3 b9 09 d4 17 3e af 39 2a 80 f5 ce 24 c3 c3 3d
+ 25 0d 14 48 10 64 a8 62 5d 4c 04 e0 26 53 76 ea
+ b7 6a ff 18 48 db df d3 cb fd 3b a3 3a cd 71 64
+ 70 12 62 3d 6f 28 2d 18 04 f7 b5 05 5a 6c 00 30
+ 12 d2 0c 10 01 0a f5 f3 95 0a bc da 6f b5 11 51
+ ec f9 2e ae 2e 88 f1 21 4f 01 83 71 eb 8e 54 64
+ 11 19 2f 47 59 e3 90 fc 04 0b 83 ba 95 8a 63 a1
+ 0c 33 94 0b 87 45 73 1f e2 fa 91 31 ab 5a 6b ce
+ 2a 90 7f 81 31 53 86 ce c7 0d a9 c1 a7 cc 94 43
+ b3 d9 76 89 0b b9 ae f8 f9 9e 34 f4 59 b1 69 11
+ 6b b1 f5 3b fb 05 1f e2 04 74 0c 6d cc c6 2e 2e
+ 40 ac d8 09 e5 6f 4e e8 26 79 a3 02 83 24 92 d6
+ ad da 3f 8e b0 dc 05 17 08 89 0f 65 42 9b 17 9e
+ 8b 81 c8 00 fd ef 2e 32 97 54 35 77 43 06 ec 4d
+ ee c7 a9 85 c2 d8 1e f6 05 83 de 65 2b a6 d3 66
+ f1 e3 09 c3 68 5f 3a a5 86 92 a0 79 a4 e5 31 49
+ 30 60 fc 21 27 5b 27 db ca e9 d5 e6 06 f1 89 ee
+ 97 49 18 56 51 c8 27 e3 ae 18 1a 87 67 58 4c da
+ c9 c5 80 92 d3 36 2b 89 49 4b 1d 16 0f 1a c8 02
+ 9d 5c 8b 81 50 c2 72 12 03 c3 43 fe f3 c3 f1 33
+ c9 5c 8b c8 28 8f e6 bb 75 33 55 f4 7c 92 87 98
+ af f5 d6 25 4b 12 ea 1e a5 35 b2 ee 52 a6 76 d6
+ 30 89 26 e0 aa 84 66 da 26 72 f8 b4 e4 65 05 00
+ f5 25 58 83 c8 80 25 90 0c 59 82 c9 a0 25 a0 0c
+ 5b 02
+</pre></details></div></article>
+<article id="spindrift">
+<a class="image" href="spindrift.png"><img src="spindrift.png" width="896" height="640" alt="Luminous blue ridges break into a lace of foam against black."></a>
+<div class="caption">
+<div class="small line"><span>Plate 05</span><a href="#top">Index ↑</a></div>
+<h2>Spindrift</h2>
+<div class="spec"><strong>67 bytes</strong> &nbsp; 896 × 640 px</div>
+<p>The top row starts with a short ramp and settles into a constant. The AvgAll predictor carries that disturbance down the image. Each time the sample above passes 233, the next prediction drops by 212.</p>
+<div class="links"><a download href="spindrift.jxl">Save JXL ↓</a><a download href="spindrift.tree">Source ↓</a></div>
+<a class="preview" href="spindrift.png">PNG preview · 463846 bytes</a>
+</div>
+<div class="notes">
+<details><summary>Prediction tree</summary><pre>
+/* Spindrift
+   The first 312 samples of the first row disturb an otherwise flat sea.
+   AvgAll mixes the disturbance into successive rows, then drops by 212
+   at a crest. RCT 3 adds the green and blue offsets to red. */
+Width 896 Height 640 Bitdepth 8 RCT 3 Orientation 2
+if c &gt; 1
+ if PPrev &gt; 208 - Set 8
+ if PPrev &gt; 115 - Set 74 - Set 84
+if c &gt; 0
+ if Prev &gt; 193 - Set 21
+ if Prev &gt; 85 - Set 65 - Set 25
+if y &gt; 0
+ if N &gt; 233 - AvgAll - 212
+ if W &gt; 246 - Set 1
+ - AvgAll + 2
+if x &gt; 311 - Set 1
+if W &gt; 207 - Set 1 - W 1
+</pre></details><details><summary>Entire JXL in hex</summary><pre>
+ ff 0a fa 13 e8 6f 18 20 26 08 06 01 00 d0 00 4b
+ 38 42 38 77 d0 28 d2 d8 81 06 06 18 5b f3 c8 09
+ 66 2c 05 16 05 4f 31 b2 aa fa a4 8b ef 86 15 c0
+ 93 e8 de 29 8d 63 27 d1 38 4f 12 ba 05 24 44 42
+ 82 03 34
+</pre></details></div></article>
+</main>
+<footer>
+<h2>How it works</h2>
+<p>Each file carries a decision tree. For every sample, the decoder follows its branches, predicts a value from nearby samples, then adds an offset. The residuals are all zero. A hidden channel lets the decoder keep intermediate values, such as a distance, without displaying them.</p>
+<p>Open any print for its full-size PNG. The download links give you the original JPEG XL and the text that compiled into it.</p>
+<div class="small line"><a href="provenance.json">r7-2bc594</a><a href="https://github.com/pmarreck/jpegxl_procedural_art">GitHub</a><a href="#top">Index ↑</a></div>
+</footer></body></html>

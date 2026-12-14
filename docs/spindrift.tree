@@ -1,0 +1,17 @@
+/* Spindrift
+   The first 312 samples of the first row disturb an otherwise flat sea.
+   AvgAll mixes the disturbance into successive rows, then drops by 212
+   at a crest. RCT 3 adds the green and blue offsets to red. */
+Width 896 Height 640 Bitdepth 8 RCT 3 Orientation 2
+if c > 1
+ if PPrev > 208 - Set 8
+ if PPrev > 115 - Set 74 - Set 84
+if c > 0
+ if Prev > 193 - Set 21
+ if Prev > 85 - Set 65 - Set 25
+if y > 0
+ if N > 233 - AvgAll - 212
+ if W > 246 - Set 1
+ - AvgAll + 2
+if x > 311 - Set 1
+if W > 207 - Set 1 - W 1
