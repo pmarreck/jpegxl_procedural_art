@@ -1,0 +1,65 @@
+# Studio exercise · change the weave
+
+A proposed `jxl-art` skill would teach three operations with the pinned
+compiler and a stock decoder. First make an interesting field with a predictor.
+Then use it to steer other channels. Finally, read back the actual file and
+compare the image and byte cost. This exercise is a small acceptance test for
+a fresh session. It needs only this checkout, Nix and ordinary shell tools.
+
+## Make Twill
+
+Run from the repository root. Keep experiments under the ignored `.local`
+directory so they stay separate from the curated plates.
+
+```sh
+./build
+compiler=$(nix build .#compiler -o result-compiler --print-out-paths)
+decoder=$(nix build .#decoder -o result-decoder --print-out-paths)
+mkdir -p .local
+study=$(mktemp -d .local/twill.XXXXXXXX)
+sed 's/- Select + 1/- Weighted + 1/' plates/loom.tree > "$study/twill.tree"
+"$compiler/bin/jxl_from_tree" "$study/twill.tree" "$study/twill.jxl"
+"$decoder/bin/djxl" --quiet --num_threads=0 "$study/twill.jxl" "$study/twill.png"
+"$decoder/bin/djxl" --quiet --num_threads=0 "$study/twill.jxl" "$study/twill.ppm"
+wc -c "$study/twill.jxl"
+sha256sum "$study/twill.ppm"
+```
+
+Compare the new PNG with `result/loom.png`. The single band of diamonds
+breaks into densely spaced diagonal ridges. Both files are 45 bytes at
+768 × 768. The measured SHA-256 of Twill's PPM with the pinned decoder is
+`b739d6fc02fc644359eb8bd044e6746e28f66e4ba8735e54274bee6aa68748f9`.
+A byte count alone would miss the change.
+
+## Read the rules
+
+- An `if property > threshold` consumes two subtrees, true first. A leaf such
+  as `- NW - 2` takes the sample diagonally above and to the left and subtracts
+  two. Indentation is for readers. The [parser](https://github.com/libjxl/libjxl/blob/v0.13.0/tools/jxl_from_tree.cc)
+  and [predictor arithmetic](https://github.com/libjxl/libjxl/blob/v0.13.0/lib/jxl/modular/encoding/context_predict.h)
+  give the exact vocabulary and boundary behavior.
+- In Loom, `Prev` in green and `PPrev` in blue both read red. In Peridot,
+  `HiddenChannel 1` puts a counter first. Each successive channel must look
+  one step farther back to read that same counter.
+- To draw a circle, approximate squared distance by summing stepped slopes.
+  In Totality the first row walks west to east, adding a slope that changes
+  every 32 columns. Subsequent rows add a vertical slope to the north sample.
+  Thresholds cut rings out of the field. At the horizon, `- N 0` holds it
+  still while a second channel keeps moving.
+- In Folded Range, find the pair of tests around `x > 200`. Change the seed
+  from `-44` to `-110` to lower that treetop by 66 rows. The neighboring trees
+  keep their own schedules. This is a useful test of channel independence.
+
+## Curate the output
+
+Change one rule at a time. Compare full decodes at the same scale, including
+the edges. Check the final JXL with `wc -c` and open the PNG before choosing.
+One early distance field compiled successfully but failed to decode. Its tree
+tested `x > 0` again inside the true branch of the same test. Remove unreachable
+splits and decode again. Another edit removed redundant color tests and saved
+ten bytes from Totality with identical decoded pixels.
+
+A reusable skill should include these experiments and a decode check. Keep
+palette and composition choices open. The next qualification step is for an
+independent session to reproduce Twill and then design a new print from a
+different seed.
