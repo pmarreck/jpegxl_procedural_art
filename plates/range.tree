@@ -1,0 +1,223 @@
+/* Folded Range
+   c0 holds the sun. c1, c2 and c3 grow independent stands of trees.
+   Test the nearest stand first in each color, then look farther back. */
+Width 960 Height 576 Bitdepth 8 HiddenChannel 4
+
+/* Blue */
+if c > 5
+  if Prev3 > 445 - Set 58
+  if Prev3 > 330 - Set 156
+  if Prev3 > 247 - Set 124
+  if Prev3 > 170 - Set 104
+  if Prev3 > 98 - Set 99
+  if Prev3 > 39 - Set 71
+  if Prev3 > 1 - Set 49
+  if Prev4 > 330 - Set 122
+  if Prev4 > 160 - Set 156
+  if Prev4 > 69 - Set 146
+  if Prev4 > 2 - Set 125
+  if Prev5 > 173 - Set 144
+  if Prev5 > 79 - Set 116
+  if Prev5 > 2 - Set 102
+  if Prev6 > 1070 - Set 208
+  - Set 29
+
+/* Green */
+if c > 4
+  if Prev2 > 445 - Set 39
+  if Prev2 > 330 - Set 193
+  if Prev2 > 247 - Set 140
+  if Prev2 > 170 - Set 103
+  if Prev2 > 98 - Set 87
+  if Prev2 > 39 - Set 56
+  if Prev2 > 1 - Set 32
+  if Prev3 > 330 - Set 135
+  if Prev3 > 160 - Set 207
+  if Prev3 > 69 - Set 176
+  if Prev3 > 2 - Set 133
+  if Prev4 > 173 - Set 215
+  if Prev4 > 79 - Set 185
+  if Prev4 > 2 - Set 152
+  if Prev5 > 1070 - Set 237
+  - Set 63
+
+/* Red */
+if c > 3
+  if Prev1 > 445 - Set 7
+  if Prev1 > 330 - Set 136
+  if Prev1 > 247 - Set 59
+  if Prev1 > 170 - Set 20
+  if Prev1 > 98 - Set 19
+  if Prev1 > 39 - Set 11
+  if Prev1 > 1 - Set 6
+  if Prev2 > 330 - Set 72
+  if Prev2 > 160 - Set 181
+  if Prev2 > 69 - Set 119
+  if Prev2 > 2 - Set 53
+  if Prev3 > 173 - Set 252
+  if Prev3 > 79 - Set 246
+  if Prev3 > 2 - Set 241
+  if Prev4 > 1070 - Set 255
+  - Set 238
+
+/* Near stand. A negative seed counts up to -1 and becomes a trunk.
+   Trunks gain 1 per row. Branches spend that height as they spread. */
+if c > 2
+  if y > 0
+    if N > -1
+      if N > 999 - N 1
+      if N > 6 - N - 6
+      if NW-N > 980 - NW - 960
+      if N-NE > -980
+       if NW-N > 18 - NW - 2
+       if N-NE > -18 - Set 0 - NE - 2
+      - NE - 960
+    if N > -2 - Set 1000 - N 1
+
+  /* First row. Each seed stores -(treetop row). */
+  if x > 882 - Set 0
+  if x > 881 - Set -140
+  if x > 762 - Set 0
+  if x > 761 - Set -256
+  if x > 331 - Set 0
+  if x > 330 - Set -276
+  if x > 201 - Set 0
+  if x > 200 - Set -44
+  if x > 43 - Set 0
+  if x > 42 - Set -116
+  - Set 0
+
+/* Middle stand. A negative seed counts up to -1 and becomes a trunk.
+   Trunks gain 1 per row. Branches spend that height as they spread. */
+if c > 1
+  if y > 0
+    if N > -1
+      if N > 999 - N 1
+      if N > 8 - N - 8
+      if NW-N > 980 - NW - 960
+      if N-NE > -980
+       if NW-N > 25 - NW - 3
+       if N-NE > -25 - Set 0 - NE - 3
+      - NE - 960
+    if N > -2 - Set 1000 - N 1
+
+  /* First row. Each seed stores -(treetop row). */
+  if x > 951 - Set 0
+  if x > 950 - Set -72
+  if x > 811 - Set 0
+  if x > 810 - Set -199
+  if x > 612 - Set 0
+  if x > 611 - Set -323
+  if x > 509 - Set 0
+  if x > 508 - Set -268
+  if x > 396 - Set 0
+  if x > 395 - Set -206
+  if x > 275 - Set 0
+  if x > 274 - Set -198
+  if x > 85 - Set 0
+  if x > 84 - Set -238
+  - Set 0
+
+/* Far stand. A negative seed counts up to -1 and becomes a trunk.
+   Trunks gain 1 per row. Branches spend that height as they spread. */
+if c > 0
+  if y > 0
+    if N > -1
+      if N > 999 - N 1
+      if N > 8 - N - 8
+      if NW-N > 980 - NW - 960
+      if N-NE > -980
+       if NW-N > 18 - NW - 3
+       if N-NE > -18 - Set 0 - NE - 3
+      - NE - 960
+    if N > -2 - Set 1000 - N 1
+
+  /* First row. Each seed stores -(treetop row). */
+  if x > 919 - Set 0
+  if x > 918 - Set -131
+  if x > 780 - Set 0
+  if x > 779 - Set -158
+  if x > 675 - Set 0
+  if x > 674 - Set -213
+  if x > 568 - Set 0
+  if x > 567 - Set -345
+  if x > 479 - Set 0
+  if x > 478 - Set -288
+  if x > 310 - Set 0
+  if x > 309 - Set -153
+  if x > 125 - Set 0
+  if x > 124 - Set -85
+  if x > 15 - Set 0
+  if x > 14 - Set -156
+  - Set 0
+
+/* Sun. Integrate a stepped slope along row zero, then down each column. */
+if y > 0
+  if y > 367 - N 16
+  if y > 357 - N 15
+  if y > 347 - N 14
+  if y > 337 - N 13
+  if y > 327 - N 12
+  if y > 317 - N 11
+  if y > 307 - N 10
+  if y > 297 - N 9
+  if y > 287 - N 8
+  if y > 277 - N 7
+  if y > 267 - N 6
+  if y > 257 - N 5
+  if y > 247 - N 4
+  if y > 237 - N 3
+  if y > 227 - N 2
+  if y > 217 - N 1
+  if y > 207 - N 0
+  if y > 197 - N -1
+if y > 187 - N -2
+if y > 177 - N -3
+if y > 167 - N -4
+if y > 157 - N -5
+if y > 147 - N -6
+if y > 137 - N -7
+if y > 127 - N -8
+if y > 117 - N -9
+if y > 107 - N -10
+if y > 97 - N -11
+if y > 87 - N -12
+if y > 77 - N -13
+if y > 67 - N -14
+if y > 57 - N -15
+- N -16
+if x > 0
+  if x > 738 - W 16
+  if x > 728 - W 15
+  if x > 718 - W 14
+  if x > 708 - W 13
+  if x > 698 - W 12
+  if x > 688 - W 11
+  if x > 678 - W 10
+  if x > 668 - W 9
+  if x > 658 - W 8
+  if x > 648 - W 7
+  if x > 638 - W 6
+  if x > 628 - W 5
+  if x > 618 - W 4
+  if x > 608 - W 3
+  if x > 598 - W 2
+  if x > 588 - W 1
+  if x > 578 - W 0
+  if x > 568 - W -1
+if x > 558 - W -2
+if x > 548 - W -3
+if x > 538 - W -4
+if x > 528 - W -5
+if x > 518 - W -6
+if x > 508 - W -7
+if x > 498 - W -8
+if x > 488 - W -9
+if x > 478 - W -10
+if x > 468 - W -11
+if x > 458 - W -12
+if x > 448 - W -13
+if x > 438 - W -14
+if x > 428 - W -15
+- W -16
+- Set 10160

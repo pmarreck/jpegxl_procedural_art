@@ -1,0 +1,138 @@
+/* Totality
+   c0 measures distance. c1 drives both water and stars.
+   Below row 450 each color tests wave height, then distance.
+   Above it the halo uses distance alone and rare prediction errors light stars. */
+Width 800 Height 800 Bitdepth 8 HiddenChannel 2
+
+/* Blue */
+if c > 3
+  if y > 450
+    if Prev3 > 216
+      if Prev4 > 1020 - Set 102 if Prev4 > 269 - Set 124 - Set 53
+    if Prev3 > 200
+      if Prev4 > 815 - Set 88 if Prev4 > 381 - Set 68 - Set 55
+    if Prev3 > 160
+      if Prev4 > 722 - Set 68 if Prev4 > 476 - Set 62 - Set 45
+    if Prev3 > 95 - Set 82
+    if Prev3 > 35 - Set 61
+    - Set 35
+  if Prev4 > 1450
+    if Prev3AbsErr > 251 - Set 146 - Set 38
+  if Prev4 > 1200 - Set 57
+  if Prev4 > 1000 - Set 64
+  if Prev4 > 841 - Set 67
+  if Prev4 > 833 - Set 84
+  if Prev4 > 760 - Set 69
+  if Prev4 > 696 - Set 77
+  if Prev4 > 653 - Set 65
+  if Prev4 > 626 - Set 36
+  if Prev4 > 600 - Set 52
+  if Prev4 > 558 - Set 157
+  if Prev4 > 514 - Set 217
+  - Set 29
+
+/* Green */
+if c > 2
+  if y > 450
+    if Prev2 > 216
+      if Prev3 > 1020 - Set 63 if Prev3 > 269 - Set 215 - Set 90
+    if Prev2 > 200
+      if Prev3 > 815 - Set 51 if Prev3 > 381 - Set 120 - Set 37
+    if Prev2 > 160
+      if Prev3 > 722 - Set 33 if Prev3 > 476 - Set 68 - Set 17
+    if Prev2 > 95 - Set 45
+    if Prev2 > 35 - Set 27
+    - Set 12
+  if Prev3 > 1450
+    if Prev2AbsErr > 251 - Set 205 - Set 14
+  if Prev3 > 1200 - Set 25
+  if Prev3 > 1000 - Set 28
+  if Prev3 > 841 - Set 33
+  if Prev3 > 833 - Set 172
+  if Prev3 > 760 - Set 35
+  if Prev3 > 696 - Set 43
+  if Prev3 > 653 - Set 54
+  if Prev3 > 626 - Set 64
+  if Prev3 > 600 - Set 122
+  if Prev3 > 558 - Set 243
+  if Prev3 > 514 - Set 252
+  - Set 10
+
+/* Red */
+if c > 1
+  if y > 450
+    if Prev1 > 216
+      if Prev2 > 1020 - Set 48 if Prev2 > 269 - Set 255 - Set 246
+    if Prev1 > 200
+      if Prev2 > 815 - Set 36 if Prev2 > 381 - Set 251 - Set 103
+    if Prev1 > 160
+      if Prev2 > 722 - Set 20 if Prev2 > 476 - Set 210 - Set 19
+    if Prev1 > 95 - Set 27
+    if Prev1 > 35 - Set 14
+    - Set 6
+  if Prev2 > 1450
+    if Prev1AbsErr > 251 - Set 250 - Set 8
+  if Prev2 > 1200 - Set 21
+  if Prev2 > 1000 - Set 32
+  if Prev2 > 841 - Set 49
+  if Prev2 > 833 - Set 253
+  if Prev2 > 760 - Set 88
+  if Prev2 > 696 - Set 142
+  if Prev2 > 653 - Set 196
+  if Prev2 > 626 - Set 235
+  if Prev2 > 514 - Set 255
+  - Set 8
+
+/* Slow the waves in two steps toward the viewer. */
+if c > 0
+  if W > 240 - Set 0
+  if N > 210 - W - 4
+  if y > 620 - Weighted + 1
+  if y > 510 - Weighted + 2
+  - Weighted + 4
+
+/* Freeze the radial field at the horizon. */
+if y > 450 - N 0
+if y > 0
+  if y > 432 - N 4
+  if y > 400 - N 3
+  if y > 368 - N 2
+  if y > 336 - N 1
+  if y > 304 - N 0
+  if y > 272 - N -1
+if y > 240 - N -2
+if y > 208 - N -3
+if y > 176 - N -4
+if y > 144 - N -5
+if y > 112 - N -6
+if y > 80 - N -7
+if y > 48 - N -8
+if y > 16 - N -9
+- N -10
+if x > 0
+  if x > 768 - W 12
+  if x > 736 - W 11
+  if x > 704 - W 10
+  if x > 672 - W 9
+  if x > 640 - W 8
+  if x > 608 - W 7
+  if x > 576 - W 6
+  if x > 544 - W 5
+  if x > 512 - W 4
+  if x > 480 - W 3
+  if x > 448 - W 2
+  if x > 416 - W 1
+  if x > 384 - W 0
+  if x > 352 - W -1
+if x > 320 - W -2
+if x > 288 - W -3
+if x > 256 - W -4
+if x > 224 - W -5
+if x > 192 - W -6
+if x > 160 - W -7
+if x > 128 - W -8
+if x > 96 - W -9
+if x > 64 - W -10
+if x > 32 - W -11
+- W -12
+- Set 4100
