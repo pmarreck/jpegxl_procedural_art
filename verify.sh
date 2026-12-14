@@ -3,7 +3,12 @@
 set -uo pipefail
 fail() { echo "$*" >&2; exit 1; }
 count=0
+index="$prints/index.html"
+[[ -s $index && -s $prints/style.css && -s $prints/provenance.json ]] || fail "Incomplete gallery"
+declare -A seen
 while read -r name width height bytes digest; do
+  [[ $name =~ ^[a-z][a-z0-9-]*$ && ! -v seen[$name] ]] || fail "Invalid or duplicate plate $name"
+  seen[$name]=1
   base="$prints/$name"
   [[ -s $base.jxl ]] || fail "Missing $name.jxl"
   [[ $(wc -c < "$base.jxl") == "$bytes" ]] || fail "$name changed size"
@@ -15,6 +20,15 @@ while read -r name width height bytes digest; do
   [[ $(sed -n '2p;2q' "$name.ppm") == "$width $height" ]] || fail "$name dimensions differ"
   djxl --quiet --num_threads=0 "$base.jxl" "$name.png" || fail "$name preview failed"
   cmp "$base.png" "$name.png" || fail "$name preview differs"
+  article=$(sed -n "/<article id=\"$name\">/,/<\\/article>/p" "$index")
+  grep -Fq "href=\"#$name\"" "$index" || fail "$name missing from index"
+  for label in "href=\"$name.jxl\"" "href=\"$name.tree\"" "src=\"$name.png\"" \
+      "$width × $height px" ">$bytes bytes<" "· $(wc -c < "$name.png") bytes"; do
+    grep -Fq "$label" <<< "$article" || fail "Missing $name gallery label or link $label"
+  done
+  # Confirm that the entire displayed hex dump represents the downloadable file.
+  hex=$(sed -n '/Entire JXL in hex/,/<\/pre>/{ /</!p; }' <<< "$article" | tr -d '[:space:]')
+  [[ $hex == "$(od -An -tx1 -v "$base.jxl" | tr -d '[:space:]')" ]] || fail "$name hex differs"
   ((count+=1))
 done < "$spec"
 matches=("$sources"/*.tree)

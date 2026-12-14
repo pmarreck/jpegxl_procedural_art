@@ -5,6 +5,14 @@
   outputs = { self, nixpkgs }:
     let
       systems = nixpkgs.lib.genAttrs [ "x86_64-linux" "aarch64-linux" "aarch64-darwin" ];
+      provenance = {
+        commit = self.rev or null;
+        dirty = self ? dirtyRev;
+        count = self.revCount or null;
+        revision = if self ? rev && self ? revCount
+          then "r${toString self.revCount}-${builtins.substring 0 6 self.rev}"
+          else if self ? dirtyRev then "Working copy" else "Unknown revision";
+      };
     in {
       packages = systems (system:
         let
@@ -47,16 +55,26 @@
               djxl --quiet --num_threads=0 "$id.jxl" "$id.png"
             done
           '';
+          gallery = pkgs.runCommand "the-weight-of-light" {
+            inherit (provenance) revision;
+          } ''
+            mkdir "$out"
+            cd "$out"
+            cp ${prints}/* .
+            cp ${./style.css} style.css
+            echo '${builtins.toJSON provenance}' > provenance.json
+            bash ${./gallery.sh} > index.html
+          '';
           verify = pkgs.runCommand "check-prints" {
             nativeBuildInputs = tools;
             sources = ./plates;
             spec = ./expected.txt;
-            inherit prints;
+            prints = gallery;
           } ''
             bash ${./verify.sh}
             touch "$out"
           '';
-        in { inherit compiler verify; default = prints; });
+        in { inherit compiler verify; decoder = pkgs.libjxl.bin; default = gallery; });
       checks = systems (system: { inherit (self.packages.${system}) verify; });
     };
 }
