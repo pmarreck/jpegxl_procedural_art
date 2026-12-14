@@ -1,0 +1,214 @@
+/* Boreal */
+Width 960 Height 608 Bitdepth 8 HiddenChannel 4
+
+/* Channel 6 · Blue from red */
+if c > 5
+  if Prev2 > 254 - Set 228
+  if Prev2 > 210 - Set 255
+  if Prev2 > 186 - Set 244
+  if Prev2 > 102 - Set 203
+  if Prev2 > 101 - Set 200
+  if Prev2 > 72 - Set 178
+  if Prev2 > 60 - Set 135
+  if Prev2 > 54 - Set 168
+  if Prev2 > 51 - Set 163
+  if Prev2 > 39 - Set 112
+  if Prev2 > 37 - Set 131
+  if Prev2 > 34 - Set 156
+  if Prev2 > 33 - Set 129
+  if Prev2 > 32 - Set 132
+  if Prev2 > 26 - Set 88
+  if Prev2 > 25 - Set 75
+  if Prev2 > 23 - Set 139
+  if Prev2 > 18 - Set 101
+  if Prev2 > 17 - Set 66
+  if Prev2 > 13 - Set 80
+  if Prev2 > 7 - Set 50 - Set 44
+
+/* Channel 5 · Green from red */
+if c > 4
+  if Prev1 > 254 - Set 250
+  if Prev1 > 210 - Set 248
+  if Prev1 > 186 - Set 243
+  if Prev1 > 102 - Set 254
+  if Prev1 > 101 - Set 150
+  if Prev1 > 72 - Set 121
+  if Prev1 > 60 - Set 61
+  if Prev1 > 54 - Set 217
+  if Prev1 > 51 - Set 121
+  if Prev1 > 39 - Set 50
+  if Prev1 > 37 - Set 85
+  if Prev1 > 34 - Set 174
+  if Prev1 > 33 - Set 80
+  if Prev1 > 32 - Set 73
+  if Prev1 > 26 - Set 35
+  if Prev1 > 25 - Set 31
+  if Prev1 > 23 - Set 125
+  if Prev1 > 18 - Set 57
+  if Prev1 > 17 - Set 32
+  if Prev1 > 13 - Set 41
+  if Prev1 > 7 - Set 20 - Set 16
+
+/* Channel 4 · Red and palette key */
+if c > 3
+  if Prev2 > 1
+    if Prev1 > 5
+      if Prev2 > 185 - Set 14 - Set 8
+    - Set 211
+  if Prev3 > 1
+    if Prev3 > 86 - Set 38 - Set 52
+  if Prev4 > 5000
+    if Prev4 > 10400 - Set 6
+    if Prev4 > 10339 - Set 102
+    if Prev4 > 10284 - Set 187 - Set 255
+  if Prev4 > 280 - Set 26
+  if Prev4 > 244 - Set 61
+  if Prev4 > 226 - Set 73
+  if Prev4 > 219 - Set 33
+  if Prev4 > 202 - Set 18
+  if Prev4 > 150 - Set 27
+  if Prev4 > 105 - Set 40
+  if Prev4 > 78 - Set 34
+  if Prev4 > 49 - Set 24
+  if Prev4 > 28 - Set 35
+  if Prev4 > 16 - Set 55
+  if Prev4 > 7 - Set 103
+  if Prev4 > 1 - Set 19 - Set 6
+
+/* Channel 3 · Count rows inside a bough to lay down snow. */
+if c > 2
+  if Prev > 1 - N 1 - Set 0
+
+/* Channel 2 · Near trees. */
+if c > 1
+  if y > 0
+    if N > -1
+      if N > 999 - N 1
+      if N > 7 - N -7
+      if NW-N > 980 - NW -960
+      if N-NE > -980
+        if NW-N > 22 - NW -3
+        if N-NE > -22 - Set 0 - NE -3
+      - NE -960
+    if N > -2 - Set 1000 - N 1
+  if x > 941 - Set 0
+  if x > 940 - Set -277
+  if x > 890 - Set 0
+  if x > 889 - Set -133
+  if x > 742 - Set 0
+  if x > 741 - Set -196
+  if x > 208 - Set 0
+  if x > 207 - Set -246
+  if x > 122 - Set 0
+  if x > 121 - Set -76
+  if x > 39 - Set 0
+  if x > 38 - Set -164 - Set 0
+
+/* Channel 1 · Middle distance firs. */
+if c > 0
+  if y > 0
+    if N > -1
+      if N > 999 - N 1
+      if N > 11 - N -11
+      if NW-N > 980 - NW -960
+      if N-NE > -980
+        if NW-N > 30 - NW -3
+        if N-NE > -30 - Set 0 - NE -3
+      - NE -960
+    if N > -2 - Set 1000 - N 1
+  if x > 924 - Set 0
+  if x > 923 - Set -239
+  if x > 838 - Set 0
+  if x > 837 - Set -184
+  if x > 808 - Set 0
+  if x > 807 - Set -120
+  if x > 676 - Set 0
+  if x > 675 - Set -226
+  if x > 637 - Set 0
+  if x > 636 - Set -282
+  if x > 572 - Set 0
+  if x > 571 - Set -333
+  if x > 455 - Set 0
+  if x > 454 - Set -317
+  if x > 349 - Set 0
+  if x > 348 - Set -239
+  if x > 277 - Set 0
+  if x > 276 - Set -251
+  if x > 248 - Set 0
+  if x > 247 - Set -142
+  if x > 174 - Set 0
+  if x > 173 - Set -100
+  if x > 72 - Set 0
+  if x > 71 - Set -182
+  if x > 13 - Set 0
+  if x > 12 - Set -124 - Set 0
+
+/* Channel 0 · Northern lights. Values over 5000 draw the moon starting at row 214. */
+if y > 213
+  if x > 548 - N -2
+  if x > 379
+    if y > 214
+      if y > 372 - N 10
+      if y > 364 - N 9
+      if y > 356 - N 8
+      if y > 348 - N 7
+      if y > 340 - N 6
+      if y > 332 - N 5
+      if y > 324 - N 4
+      if y > 316 - N 3
+      if y > 308 - N 2
+      if y > 300 - N 1
+      if y > 292 - N 0
+      if y > 284 - N -1
+      if y > 276 - N -2
+      if y > 268 - N -3
+      if y > 260 - N -4
+      if y > 252 - N -5
+      if y > 244 - N -6
+      if y > 236 - N -7
+      if y > 228 - N -8
+      if y > 220 - N -9 - N -10
+    if x > 380
+      if x > 540 - W 10
+      if x > 532 - W 9
+      if x > 524 - W 8
+      if x > 516 - W 7
+      if x > 508 - W 6
+      if x > 500 - W 5
+      if x > 492 - W 4
+      if x > 484 - W 3
+      if x > 476 - W 2
+      if x > 468 - W 1
+      if x > 460 - W 0
+      if x > 452 - W -1
+      if x > 444 - W -2
+      if x > 436 - W -3
+      if x > 428 - W -4
+      if x > 420 - W -5
+      if x > 412 - W -6
+      if x > 404 - W -7
+      if x > 396 - W -8
+      if x > 388 - W -9 - W -10
+    - Set 10860
+  - N -2
+if y > 0 - N -2
+if x > 858 - W 2
+if x > 789 - W 1
+if x > 709 - W -1
+if x > 652 - W -2
+if x > 620 - W -3
+if x > 594 - W -1
+if x > 545 - W 1
+if x > 503 - W 2
+if x > 451 - W 1
+if x > 428 - W -1
+if x > 380 - W -2
+if x > 350 - W -1
+if x > 311 - W 1
+if x > 265 - W 2
+if x > 231 - W 1
+if x > 210 - W -1
+if x > 172 - W -2
+if x > 135 - W -1
+if x > 105 - W 1
+if x > 0 - W 2 - Set 120

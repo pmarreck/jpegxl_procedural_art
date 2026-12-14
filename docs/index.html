@@ -2,7 +2,7 @@
 <html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Weight of Light · JPEG XL</title>
-<meta name="description" content="Five original JPEG XL prints in 1,300 bytes. See the pictures, edit their prediction trees and inspect every byte.">
+<meta name="description" content="9 original JPEG XL prints in 3,586 bytes. See the pictures, edit their prediction trees and inspect every byte.">
 <meta property="og:title" content="The Weight of Light">
 <meta property="og:image" content="https://pmarreck.github.io/jpegxl_procedural_art/range.png">
 <meta property="og:image:alt" content="Three ranks of teal and apricot firs overlap a vermilion sun.">
@@ -15,24 +15,36 @@
 </div></div>
 <div id="notice" role="status"></div>
 <h1>The Weight <i>of Light</i></h1>
-<p><strong>1,300 bytes</strong> across 5 files. A standard decoder draws all 2,946,048 pixels.</p>
+<p><strong>3,586 bytes</strong> across 9 files. A standard decoder draws all 5,299,200 pixels.</p>
 </header>
 <nav aria-label="Jump to a print">
 <a href="#totality" style="--ratio: 800 / 800">
 <picture><source type="image/jxl" srcset="totality.jxl"><img src="totality.png" alt=""></picture>
 <span><b>01</b> Totality <em>444 B</em></span></a>
-<a href="#loom" style="--ratio: 768 / 768">
-<picture><source type="image/jxl" srcset="loom.jxl"><img src="loom.png" alt=""></picture>
-<span><b>02</b> Loom <em>45 B</em></span></a>
-<a href="#peridot" style="--ratio: 768 / 768">
-<picture><source type="image/jxl" srcset="peridot.jxl"><img src="peridot.png" alt=""></picture>
-<span><b>03</b> Peridot <em>86 B</em></span></a>
+<a href="#home" style="--ratio: 768 / 768">
+<picture><source type="image/jxl" srcset="home.jxl"><img src="home.png" alt=""></picture>
+<span><b>02</b> Last One Home <em>863 B</em></span></a>
+<a href="#carol" style="--ratio: 768 / 768">
+<picture><source type="image/jxl" srcset="carol.jxl"><img src="carol.png" alt=""></picture>
+<span><b>03</b> O Tannenbaum <em>591 B</em></span></a>
+<a href="#borealis" style="--ratio: 960 / 608">
+<picture><source type="image/jxl" srcset="borealis.jxl"><img src="borealis.png" alt=""></picture>
+<span><b>04</b> Boreal <em>668 B</em></span></a>
 <a href="#range" style="--ratio: 960 / 576">
 <picture><source type="image/jxl" srcset="range.jxl"><img src="range.png" alt=""></picture>
-<span><b>04</b> Folded Range <em>658 B</em></span></a>
+<span><b>05</b> Folded Range <em>658 B</em></span></a>
 <a href="#spindrift" style="--ratio: 896 / 640">
 <picture><source type="image/jxl" srcset="spindrift.jxl"><img src="spindrift.png" alt=""></picture>
-<span><b>05</b> Spindrift <em>67 B</em></span></a>
+<span><b>06</b> Spindrift <em>67 B</em></span></a>
+<a href="#loom" style="--ratio: 768 / 768">
+<picture><source type="image/jxl" srcset="loom.jxl"><img src="loom.png" alt=""></picture>
+<span><b>07</b> Loom <em>45 B</em></span></a>
+<a href="#counterweight" style="--ratio: 768 / 768">
+<picture><source type="image/jxl" srcset="counterweight.jxl"><img src="counterweight.png" alt=""></picture>
+<span><b>08</b> Counterweight <em>164 B</em></span></a>
+<a href="#peridot" style="--ratio: 768 / 768">
+<picture><source type="image/jxl" srcset="peridot.jxl"><img src="peridot.png" alt=""></picture>
+<span><b>09</b> Peridot <em>86 B</em></span></a>
 </nav><main>
 <article id="totality">
 <a class="image" href="totality.jxl"><picture><source type="image/jxl" srcset="totality.jxl"><img src="totality.png" width="800" height="800" alt="A dark disk edged in white fire casts a broken reflection across a midnight sea."></picture></a>
@@ -214,82 +226,888 @@ if x &gt; 32 - W -11
  32 02 ec 28 05 e4 e0 31 60 70 ce 0f c0 e2 69 00
  e4 91 26 c1 0a 44 06 2c 81 64 c8 12
 </pre></details></div></article>
-<article id="loom">
-<a class="image" href="loom.jxl"><picture><source type="image/jxl" srcset="loom.jxl"><img src="loom.png" width="768" height="768" alt="A row of translucent rainbow folds crosses a band of dark diamonds."></picture></a>
+<article id="home">
+<a class="image" href="home.jxl"><picture><source type="image/jxl" srcset="home.jxl"><img src="home.png" width="768" height="768" alt="Footprints lead through snow to the lit windows of a red house. Smoke curls into a plum sky."></picture></a>
 <div class="caption">
 <div class="small line"><span>Plate 02</span><a href="#top">Index ↑</a></div>
-<h2>Loom</h2>
-<div class="spec"><strong>45 bytes</strong> &nbsp; 768 × 768 px</div>
-<p>Red rises in steps of five along the top edge. Below it, the Select predictor chooses between two neighbors. Whenever red passes 150, green and blue exchange diagonals.</p>
-<div class="links"><a download href="loom.jxl">Save JXL ↓</a><a download href="loom.tree">Source ↓</a></div>
-<a class="preview" href="loom.png">PNG preview · 71873 bytes</a>
+<h2>Last One Home</h2>
+<div class="spec"><strong>863 bytes</strong> &nbsp; 768 × 768 px</div>
+<p>At row 232 the decoder trades the curl of smoke for three rooflines. At row 623 it uses the same channel again to trace the path. A counter alternates left and right footprints.</p>
+<div class="links"><a download href="home.jxl">Save JXL ↓</a><a download href="home.tree">Source ↓</a></div>
+<a class="preview" href="home.png">PNG preview · 58164 bytes</a>
 </div>
 <div class="notes">
 <details><summary>Prediction tree</summary><pre>
-/* Loom
-   Blue and green take opposite diagonals at the same red threshold.
-   Select carries the sawtooth down until the reset wave catches it. */
-Width 768 Height 768 Bitdepth 8
+/* Last One Home */
+Width 768 Height 768 Bitdepth 8 HiddenChannel 4
+
+/* Channel 6 · Blue from red */
+if c &gt; 5
+  if Prev2 &gt; 255 - Set 50
+  if Prev2 &gt; 254 - Set 222
+  if Prev2 &gt; 253 - Set 114
+  if Prev2 &gt; 236 - Set 200
+  if Prev2 &gt; 227 - Set 195
+  if Prev2 &gt; 205 - Set 170
+  if Prev2 &gt; 197 - Set 41
+  if Prev2 &gt; 188 - Set 156
+  if Prev2 &gt; 158 - Set 98
+  if Prev2 &gt; 150 - Set 124
+  if Prev2 &gt; 132 - Set 58
+  if Prev2 &gt; 120 - Set 115
+  if Prev2 &gt; 94 - Set 48
+  if Prev2 &gt; 48 - Set 89
+  if Prev2 &gt; 37 - Set 44
+  if Prev2 &gt; 35 - Set 83
+  if Prev2 &gt; 20 - Set 56 - Set 84
+
+/* Channel 5 · Green from red */
+if c &gt; 4
+  if Prev1 &gt; 255 - Set 158
+  if Prev1 &gt; 254 - Set 245
+  if Prev1 &gt; 253 - Set 216
+  if Prev1 &gt; 236 - Set 224
+  if Prev1 &gt; 227 - Set 189
+  if Prev1 &gt; 205 - Set 168
+  if Prev1 &gt; 197 - Set 41
+  if Prev1 &gt; 188 - Set 158
+  if Prev1 &gt; 158 - Set 75
+  if Prev1 &gt; 150 - Set 94
+  if Prev1 &gt; 132 - Set 49
+  if Prev1 &gt; 120 - Set 87
+  if Prev1 &gt; 94 - Set 28
+  if Prev1 &gt; 48 - Set 48
+  if Prev1 &gt; 37 - Set 21
+  if Prev1 &gt; 35 - Set 55
+  if Prev1 &gt; 20 - Set 27 - Set 65
+
+/* Channel 4 · Red and palette key */
+if c &gt; 3
+  if Prev3 &gt; 0 - Set 255
+  if Prev4AbsErr &gt; 248 - Set 228
+  if y &gt; 623
+    if y &gt; 635
+      if Prev1 &gt; 36 - Set 255
+      if Prev1 &gt; 24
+        if Prev2 &gt; 14 - Set 255
+        if Prev2 &gt; 4 - Set 228 - Set 255
+      if Prev1 &gt; 14 - Set 255
+      if Prev1 &gt; 2
+        if Prev2 &gt; -4 - Set 255
+        if Prev2 &gt; -14 - Set 228 - Set 255
+      - Set 255
+    - Set 228
+  if y &gt; 231
+    if Prev2 &gt; 42
+      if y &gt; 449
+        if x &gt; 716 - Set 133
+        if x &gt; 710
+          if y &gt; 590 - Set 133
+          if y &gt; 583 - Set 255
+          if y &gt; 505 - Set 38 - Set 133
+        if x &gt; 675
+          if y &gt; 590 - Set 133
+          if y &gt; 583 - Set 255
+          if y &gt; 577 - Set 38
+          if y &gt; 548 - Set 256
+          if y &gt; 543 - Set 38
+          if y &gt; 513 - Set 254
+          if y &gt; 505 - Set 38 - Set 133
+        if x &gt; 669
+          if y &gt; 590 - Set 133
+          if y &gt; 583 - Set 255
+          if y &gt; 505 - Set 38 - Set 133
+        if x &gt; 634
+          if y &gt; 590 - Set 133
+          if y &gt; 583 - Set 255
+          if y &gt; 577 - Set 38
+          if y &gt; 548 - Set 256
+          if y &gt; 543 - Set 38
+          if y &gt; 513 - Set 254
+          if y &gt; 505 - Set 38 - Set 133
+        if x &gt; 628
+          if y &gt; 590 - Set 133
+          if y &gt; 583 - Set 255
+          if y &gt; 505 - Set 38 - Set 133
+        if x &gt; 557 - Set 133
+        if x &gt; 530 - Set 95
+        if x &gt; 516 - Set 198
+        if x &gt; 510
+          if y &gt; 572 - Set 198
+          if y &gt; 565 - Set 255
+          if y &gt; 470 - Set 38 - Set 198
+        if x &gt; 478
+          if y &gt; 572 - Set 198
+          if y &gt; 565 - Set 255
+          if y &gt; 559 - Set 38
+          if y &gt; 521 - Set 256
+          if y &gt; 516 - Set 38
+          if y &gt; 478 - Set 254
+          if y &gt; 470 - Set 38 - Set 198
+        if x &gt; 472
+          if y &gt; 572 - Set 198
+          if y &gt; 565 - Set 255
+          if y &gt; 470 - Set 38 - Set 198
+        if x &gt; 440
+          if y &gt; 572 - Set 198
+          if y &gt; 565 - Set 255
+          if y &gt; 559 - Set 38
+          if y &gt; 521 - Set 256
+          if y &gt; 516 - Set 38
+          if y &gt; 478 - Set 254
+          if y &gt; 470 - Set 38 - Set 198
+        if x &gt; 434
+          if y &gt; 572 - Set 198
+          if y &gt; 565 - Set 255
+          if y &gt; 470 - Set 38 - Set 198
+        if x &gt; 421 - Set 198
+        if x &gt; 355
+          if y &gt; 613 - Set 38
+          if y &gt; 541 - Set 16
+          if y &gt; 506 - Set 254
+          if y &gt; 492 - Set 16
+          if y &gt; 483 - Set 38 - Set 198
+        if x &gt; 342 - Set 198
+        if x &gt; 336
+          if y &gt; 572 - Set 198
+          if y &gt; 565 - Set 255
+          if y &gt; 470 - Set 38 - Set 198
+        if x &gt; 304
+          if y &gt; 572 - Set 198
+          if y &gt; 565 - Set 255
+          if y &gt; 559 - Set 38
+          if y &gt; 521 - Set 256
+          if y &gt; 516 - Set 38
+          if y &gt; 478 - Set 254
+          if y &gt; 470 - Set 38 - Set 198
+        if x &gt; 298
+          if y &gt; 572 - Set 198
+          if y &gt; 565 - Set 255
+          if y &gt; 470 - Set 38 - Set 198
+        if x &gt; 266
+          if y &gt; 572 - Set 198
+          if y &gt; 565 - Set 255
+          if y &gt; 559 - Set 38
+          if y &gt; 521 - Set 256
+          if y &gt; 516 - Set 38
+          if y &gt; 478 - Set 254
+          if y &gt; 470 - Set 38 - Set 198
+        if x &gt; 260
+          if y &gt; 572 - Set 198
+          if y &gt; 565 - Set 255
+          if y &gt; 470 - Set 38 - Set 198
+        if x &gt; 246 - Set 198
+        if x &gt; 227 - Set 95
+        if x &gt; 149 - Set 36
+        if x &gt; 143
+          if y &gt; 572 - Set 36
+          if y &gt; 565 - Set 255
+          if y &gt; 470 - Set 38 - Set 36
+        if x &gt; 104
+          if y &gt; 572 - Set 36
+          if y &gt; 565 - Set 255
+          if y &gt; 559 - Set 38
+          if y &gt; 521 - Set 256
+          if y &gt; 516 - Set 38
+          if y &gt; 478 - Set 254
+          if y &gt; 470 - Set 38 - Set 36
+        if x &gt; 98
+          if y &gt; 572 - Set 36
+          if y &gt; 565 - Set 255
+          if y &gt; 470 - Set 38 - Set 36
+        if x &gt; 59
+          if y &gt; 572 - Set 36
+          if y &gt; 565 - Set 255
+          if y &gt; 559 - Set 38
+          if y &gt; 521 - Set 256
+          if y &gt; 516 - Set 38
+          if y &gt; 478 - Set 254
+          if y &gt; 470 - Set 38 - Set 36
+        if x &gt; 53
+          if y &gt; 572 - Set 36
+          if y &gt; 565 - Set 255
+          if y &gt; 470 - Set 38 - Set 36
+        - Set 36
+      if x &gt; 557 - Set 133
+      if x &gt; 530 - Set 95
+      if x &gt; 422 - Set 198
+      if x &gt; 416
+        if y &gt; 430 - Set 198
+        if y &gt; 423 - Set 255
+        if y &gt; 360 - Set 38 - Set 198
+      if x &gt; 391
+        if y &gt; 430 - Set 198
+        if y &gt; 423 - Set 255
+        if y &gt; 417 - Set 38
+        if y &gt; 395 - Set 256
+        if y &gt; 390 - Set 38
+        if y &gt; 368 - Set 254
+        if y &gt; 360 - Set 38 - Set 198
+      if x &gt; 385
+        if y &gt; 430 - Set 198
+        if y &gt; 423 - Set 255
+        if y &gt; 360 - Set 38 - Set 198
+      if x &gt; 360
+        if y &gt; 430 - Set 198
+        if y &gt; 423 - Set 255
+        if y &gt; 417 - Set 38
+        if y &gt; 395 - Set 256
+        if y &gt; 390 - Set 38
+        if y &gt; 368 - Set 254
+        if y &gt; 360 - Set 38 - Set 198
+      if x &gt; 354
+        if y &gt; 430 - Set 198
+        if y &gt; 423 - Set 255
+        if y &gt; 360 - Set 38 - Set 198
+      if x &gt; 246 - Set 198
+      if x &gt; 227 - Set 95 - Set 36
+    if Prev2 &gt; 26 - Set 38
+    if Prev2 &gt; 18 - Set 228
+    if Prev2 &gt; 0 - Set 255
+    if x &gt; 469
+      if x &gt; 512
+        if y &gt; 530 - Set 255
+        if y &gt; 335 - Set 228 - Set 159
+      if y &gt; 240
+        if y &gt; 250 - Set 198 - Set 38
+      - Set 255
+    if y &gt; 530 - Set 255
+    if y &gt; 335 - Set 228 - Set 159
+  if Prev2Abs &gt; 19
+    if y &gt; 206 - Set 159
+    if y &gt; 106 - Set 49 - Set 21
+  if Prev2Abs &gt; 11
+    if y &gt; 117 - Set 189 - Set 121
+  if y &gt; 64
+    if y &gt; 153 - Set 237 - Set 206
+  - Set 151
+
+/* Channel 3 · Clock for the alternating steps. */
+if c &gt; 2
+  if x &gt; 0 - W 0
+  if N &gt; 45 - Set 0 - N 1
+
+/* Channel 2 · Measure the smoke, then the roofs, then the path in three row bands. */
 if c &gt; 1
-  if PPrev &gt; 150 - NE + 3 - NW - 2
+  if y &gt; 622
+    if y &gt; 745 - N 0
+    if y &gt; 736 - NE 0
+    if y &gt; 705 - N 0
+    if y &gt; 697 - NE 0
+    if y &gt; 672 - N 0
+    if y &gt; 664 - NE 0
+    if y &gt; 623 - N 0
+    if x &gt; 0 - W 1 - Set -388
+  if y &gt; 231
+    if y &gt; 232 - N 1
+    if x &gt; 672 - W -1
+    if x &gt; 558 - W 1
+    if x &gt; 557 - Set -282
+    if x &gt; 388 - W -1
+    if x &gt; 228 - W 1
+    if x &gt; 227 - Set -202
+    if x &gt; 101 - W -1
+    if x &gt; 0 - W 1 - Set -213
+  if y &gt; 210 - N 0
+  if y &gt; 192 - N -1
+  if y &gt; 173 - N -2
+  if y &gt; 150 - N -1
+  if y &gt; 133 - N 0
+  if y &gt; 112 - N 1
+  if y &gt; 89 - N 0
+  if y &gt; 67 - N -1
+  if y &gt; 45 - N -2
+  if y &gt; 0 - N -1
+  if x &gt; 0 - W 1 - Set -321
+
+/* Channel 1 · Grow diamonds around the largest prediction errors. */
 if c &gt; 0
-  if Prev &gt; 150 - NW + 2 - NE - 1
-if N &gt; 248 - Set 6
-if W &gt; 248 - Set 6
-if y &gt; 0 - Select + 1
-- W + 5
+  if PrevAbsErr &gt; 253 - Set 7
+  if N &gt; 4 - N -1
+  if N &gt; 0
+    if NW-N &gt; -1
+      if N-NE &gt; 0 - Set 0 - N -1
+    - Set 0
+  if NW-N &gt; 4 - NW -1
+  if N-NE &gt; -5 - Set 0 - NE -1
+
+/* Channel 0 · Weighted field for snowfall. */
+if W &gt; 240 - Set 0
+if N &gt; 210 - W -4 - Weighted 4
 </pre></details><details><summary>Entire JXL in hex</summary><pre>
- ff 0a fa 17 01 91 08 06 01 00 84 00 4b 38 41 bc
- 8d 5f 65 d6 d9 b3 0c 39 a2 d8 9c 3c 4b 7e 78 45
- 40 1e 28 29 1e 9e 92 4d 58 98 0a 09 06
+ ff 0a fa 17 01 15 3a 80 0e a0 03 e8 00 09 08 00
+ 06 00 01 00 24 0d 2b b9 72 5e 8a 66 34 d0 bb c8
+ 78 a7 bb 18 1c 17 e3 31 32 32 32 c6 a8 a8 a8 78
+ 91 51 51 51 b1 51 b1 d1 51 d1 d1 11 31 8c 45 56
+ a8 18 22 46 66 8c f1 2e c6 78 ce 18 33 51 40 8a
+ 73 43 77 bb 65 8c f1 2e 06 5d 0c 16 8c 8c 17 2f
+ 22 2a 2a 32 32 36 5e 54 74 54 04 11 7b f1 e2 fd
+ 95 50 00 c0 14 3a 04 e8 8f 9e a8 6f 1b f0 95 41
+ fc 53 c3 ee 79 3c 10 81 f0 d2 47 90 55 a0 00 fd
+ af 6a c0 4b b0 c8 da ea c0 76 4b 18 79 93 ec 95
+ d3 d3 fd a1 3d 36 60 3b 6b ec 8f b4 e1 60 4a fa
+ 18 5b e8 de 73 50 e1 0c 2e 9d 5f 48 b3 4c 42 52
+ 0e 03 1f 00 dd 68 00 23 89 82 04 85 54 29 2d 83
+ 27 99 a3 9f 79 e5 0b 59 27 38 bd a0 7b 92 99 1a
+ 7e 30 08 c2 17 15 04 2f 0f 4c 5c c5 e1 1b 02 32
+ 7b f1 fe 6e 34 b8 b3 78 e6 9a 30 ef 59 5a ee 68
+ e1 d7 27 ed 82 57 c8 d1 c1 1c 62 bd 2b 30 a4 0d
+ 46 88 5e 49 82 32 eb f5 59 fa 5f 06 e3 db a5 2b
+ 46 4f 8c 22 21 43 85 03 30 54 cf 29 b3 7c c9 02
+ 12 cf 80 ac 61 5b 00 32 56 85 72 07 1c 12 74 f6
+ 91 4d ee 84 97 25 ee 1e ff ff df 72 8e ce 6e df
+ fc 82 18 55 73 58 52 98 68 b0 8c e8 8e 2a 4a 0f
+ be 57 35 7a 94 cd 1a 5d 8f 09 f9 89 0f 96 a3 73
+ f7 b1 63 d8 da 41 80 e4 29 e6 1b 32 86 e4 03 ae
+ 42 c2 a4 c5 f2 e0 27 47 f2 bf 87 45 5e 8e ce 94
+ 0f bd 0b ca 72 48 e0 17 b5 7b 7a a1 37 e2 86 7f
+ 7c f6 34 23 f8 fa 8e 47 88 b8 fc a0 e7 79 39 3a
+ e9 bf b5 e6 74 67 b0 82 ff 94 8f e8 4f 38 fa 3f
+ 3b db 90 30 ab 0b cc 7b 4e 9c 73 25 f6 80 94 10
+ 93 7e 8e 5d 5a 8e ce d6 35 cf 47 0d 3a d7 e9 a2
+ c8 b4 e4 1b 4f 47 40 db 56 11 95 55 61 87 99 20
+ 05 da 14 3f 2e df 48 2f 58 8e 65 74 5f 62 f3 c5
+ 0e 43 73 36 b9 b8 e2 88 30 7d 03 e3 b9 9d 04 e9
+ 04 15 6d 0e 3c 7a 99 f4 73 1b f2 27 b8 00 69 f9
+ a8 19 b7 3e dd 7c 1c 7b 0a 00 15 5c ba a8 63 7c
+ 2e 36 06 7c cc 2c 5a 8c 0f f4 da 19 36 5f a3 23
+ 34 e7 7a 86 19 08 72 40 4d e4 fb 53 e1 e2 c0 af
+ 3f cf f3 76 34 ec e5 7f 9e a1 4f 34 5d 9f 9b da
+ e1 0f 0f f3 c0 00 28 60 a8 41 d8 b8 fc 88 5c cb
+ d4 78 af 57 b8 0d 9a a9 61 9b 22 fb ff 32 35 1e
+ ff 9d ec 51 b6 2c 27 be 35 e8 6f 6a 3c 02 92 d2
+ 06 f8 8e 20 d8 fc 97 58 b7 a9 19 b4 d3 d1 9e 13
+ ae 2f df 2a cb d9 59 de 8a 73 05 08 36 b6 68 ed
+ 18 c8 cc 85 c6 1e ce 2f 3a af f4 08 f6 16 a6 9a
+ 67 4d cd c6 97 a7 9a 3f cf 30 1e 91 7d cb d4 e0
+ 5b 78 8a 61 82 8d cd 7f 91 2c 9b 1a 4f a9 92 70
+ e2 ef 51 5b a6 c6 9b 9d b7 00 a1 f5 d5 e6 bf 4c
+ 22 57 cd 0c 83 26 78 4e 7c 74 5c eb e3 6c aa b7
+ 9c 11 00 82 0d bf 24 9f cd 51 8d 3d 9e 23 02 7a
+ 8b c2 ba 35 9e 38 cc db 7c eb d5 98 35 5e 5a d8
+ cc ff 0a c9 64 8d 27 59 54 27 3e 2b 81 c5 1a 8f
+ 1b fb 00 c1 8c e2 f9 2f d6 7e 08 ed 39 41 a0 f4
+ 2d 6f dd 37 03 04 b3 74 c2 b4 87 0d ee 2d 53 82
+ 35 88 0c 58 02 c9 90 25 98 0c 5a 02 ca b0 25
 </pre></details></div></article>
-<article id="peridot">
-<a class="image" href="peridot.jxl"><picture><source type="image/jxl" srcset="peridot.jxl"><img src="peridot.png" width="768" height="768" alt="Lime facets and pink seams cut diagonally through a dark field."></picture></a>
+<article id="carol">
+<a class="image" href="carol.jxl"><picture><source type="image/jxl" srcset="carol.jxl"><img src="carol.png" width="768" height="768" alt="A Christmas tree with a sharp gold star, red and yellow lights and two gifts in the snow."></picture></a>
 <div class="caption">
 <div class="small line"><span>Plate 03</span><a href="#top">Index ↑</a></div>
-<h2>Peridot</h2>
-<div class="spec"><strong>86 bytes</strong> &nbsp; 768 × 768 px</div>
-<p>Three color ramps enter from the top and both sides. A hidden counter tells each one when to turn. A reversible color transform gives the facets their acid green.</p>
-<div class="links"><a download href="peridot.jxl">Save JXL ↓</a><a download href="peridot.tree">Source ↓</a></div>
-<a class="preview" href="peridot.png">PNG preview · 494183 bytes</a>
+<h2>O Tannenbaum</h2>
+<div class="spec"><strong>591 bytes</strong> &nbsp; 768 × 768 px</div>
+<p>Watch what happens to a snowflake when it lands on a branch. The decoder reads the same diamond as a point of light. A second distance field stretches the star into four long rays.</p>
+<div class="links"><a download href="carol.jxl">Save JXL ↓</a><a download href="carol.tree">Source ↓</a></div>
+<a class="preview" href="carol.png">PNG preview · 65738 bytes</a>
 </div>
 <div class="notes">
 <details><summary>Prediction tree</summary><pre>
-/* Peridot
-   A clock in c0 tells three ramps when to turn. Feed fresh ramps
-   in at both edges and let the reversible color transform mix them. */
-Width 768 Height 768 Bitdepth 8 HiddenChannel 1 RCT 6
-if c &gt; 0
- if y &gt; 0
+/* O Tannenbaum */
+Width 768 Height 768 Bitdepth 8 HiddenChannel 4
+
+/* Channel 6 · Blue from red */
+if c &gt; 5
+  if Prev2 &gt; 259 - Set 234
+  if Prev2 &gt; 258 - Set 46
+  if Prev2 &gt; 257 - Set 64
+  if Prev2 &gt; 256 - Set 26
+  if Prev2 &gt; 255 - Set 49
+  if Prev2 &gt; 254 - Set 166
+  if Prev2 &gt; 253 - Set 162
+  if Prev2 &gt; 252 - Set 92
+  if Prev2 &gt; 251 - Set 173
+  if Prev2 &gt; 250 - Set 115
+  if Prev2 &gt; 249 - Set 54
+  if Prev2 &gt; 237 - Set 255
+  if Prev2 &gt; 231 - Set 243
+  if Prev2 &gt; 220 - Set 42
+  if Prev2 &gt; 205 - Set 233
+  if Prev2 &gt; 195 - Set 235
+  if Prev2 &gt; 186 - Set 46
+  if Prev2 &gt; 164 - Set 208
+  if Prev2 &gt; 163 - Set 170
+  if Prev2 &gt; 156 - Set 213
+  if Prev2 &gt; 116 - Set 160
+  if Prev2 &gt; 88 - Set 136
+  if Prev2 &gt; 53 - Set 51
+  if Prev2 &gt; 43 - Set 118
+  if Prev2 &gt; 23 - Set 96
+  if Prev2 &gt; 15 - Set 56
+  if Prev2 &gt; 13 - Set 74
+  if Prev2 &gt; 7 - Set 55 - Set 42
+
+/* Channel 5 · Green from red */
+if c &gt; 4
+  if Prev1 &gt; 259 - Set 255
+  if Prev1 &gt; 258 - Set 181
+  if Prev1 &gt; 257 - Set 102
+  if Prev1 &gt; 256 - Set 179
+  if Prev1 &gt; 255 - Set 52
+  if Prev1 &gt; 254 - Set 255
+  if Prev1 &gt; 253 - Set 254
+  if Prev1 &gt; 252 - Set 206
+  if Prev1 &gt; 251 - Set 249
+  if Prev1 &gt; 250 - Set 230
+  if Prev1 &gt; 249 - Set 73
+  if Prev1 &gt; 237 - Set 246
+  if Prev1 &gt; 231 - Set 247
+  if Prev1 &gt; 220 - Set 55
+  if Prev1 &gt; 205 - Set 223
+  if Prev1 &gt; 195 - Set 215
+  if Prev1 &gt; 186 - Set 24
+  if Prev1 &gt; 164 - Set 193
+  if Prev1 &gt; 163 - Set 220
+  if Prev1 &gt; 156 - Set 181
+  if Prev1 &gt; 116 - Set 134
+  if Prev1 &gt; 88 - Set 184
+  if Prev1 &gt; 53 - Set 38
+  if Prev1 &gt; 43 - Set 156
+  if Prev1 &gt; 23 - Set 128
+  if Prev1 &gt; 15 - Set 55
+  if Prev1 &gt; 13 - Set 98
+  if Prev1 &gt; 7 - Set 67 - Set 22
+
+/* Channel 4 · Red and palette key */
+if c &gt; 3
+  if y &gt; 708 - Set 238
+  if y &gt; 118
+    if Prev2 &gt; 1
+      if Prev4AbsErr &gt; 252 - Set 255
+      if Prev3 &gt; 0
+        if Prev3 &gt; 5 - Set 256
+        if Prev3 &gt; 3 - Set 254 - Set 257
+      if Prev2Err &gt; 16 - Set 232
+      if Prev2 &gt; 800 - Set 16
+      if Prev2 &gt; 480 - Set 164
+      if Prev2 &gt; 366 - Set 89
+      if Prev2 &gt; 274 - Set 44
+      if Prev2 &gt; 176 - Set 24
+      if Prev2 &gt; 91 - Set 14 - Set 8
+    if y &gt; 621
+      if x &gt; 403
+        if x &gt; 493
+          if Prev1 &gt; 157 - Set 238
+          if Prev1 &gt; 113 - Set 196 - Set 157
+        if x &gt; 410
+          if y &gt; 697
+            if Prev1 &gt; 157 - Set 238
+            if Prev1 &gt; 113 - Set 196 - Set 157
+          if y &gt; 661
+            if x &gt; 446
+              if y &gt; 673 - Set 187 - Set 250
+            if x &gt; 435 - Set 253
+            if y &gt; 673 - Set 187 - Set 250
+          if Prev1 &gt; 157 - Set 238
+          if Prev1 &gt; 113 - Set 196 - Set 157
+        if Prev1 &gt; 157 - Set 238
+        if Prev1 &gt; 113 - Set 196 - Set 157
+      if x &gt; 354
+        if x &gt; 396
+          if Prev1 &gt; 157 - Set 238
+          if Prev1 &gt; 113 - Set 196 - Set 157
+        if x &gt; 371
+          if y &gt; 686
+            if Prev1 &gt; 157 - Set 238
+            if Prev1 &gt; 113 - Set 196 - Set 157
+          - Set 54
+        if Prev1 &gt; 157 - Set 238
+        if Prev1 &gt; 113 - Set 196 - Set 157
+      if x &gt; 289
+        if y &gt; 687
+          if Prev1 &gt; 157 - Set 238
+          if Prev1 &gt; 113 - Set 196 - Set 157
+        if y &gt; 625
+          if x &gt; 325
+            if y &gt; 637 - Set 221 - Set 258
+          if x &gt; 314 - Set 252
+          if y &gt; 637 - Set 221 - Set 258
+        if Prev1 &gt; 157 - Set 238
+        if Prev1 &gt; 113 - Set 196 - Set 157
+      if Prev1 &gt; 157 - Set 238
+      if Prev1 &gt; 113 - Set 196 - Set 157
+    if y &gt; 454
+      if x &gt; 396
+        if Prev3 &gt; 0
+          if Prev3 &gt; 5 - Set 117 - Set 206
+        if Prev4AbsErr &gt; 249 - Set 165 - Set 7
+      if x &gt; 371 - Set 54
+      if Prev3 &gt; 0
+        if Prev3 &gt; 5 - Set 117 - Set 206
+      if Prev4AbsErr &gt; 249 - Set 165 - Set 7
+    if Prev3 &gt; 0
+      if Prev3 &gt; 5 - Set 117 - Set 206
+    if Prev4AbsErr &gt; 249 - Set 165 - Set 7
+  if Prev1 &gt; 65
+    if Prev3 &gt; 0
+      if Prev3 &gt; 5 - Set 117 - Set 206
+    if Prev4AbsErr &gt; 249 - Set 165 - Set 7
+  if Prev1 &gt; 53 - Set 259
+  if Prev1 &gt; 38 - Set 251 - Set 260
+
+/* Channel 3 · Measure the star above and the shadow below. */
+if c &gt; 2
+  if y &gt; 620
+    if y &gt; 686 - N 8
+    if y &gt; 621 - N -8
+    if x &gt; 384 - W 1
+    if x &gt; 0 - W -1 - Set 904
+  if y &gt; 0
+    if y &gt; 92 - N 1
+    if y &gt; 84 - N 2
+    if y &gt; 80 - N 6
+    if y &gt; 76 - N -6
+    if y &gt; 68 - N -2 - N -1
   if x &gt; 0
-   if x &gt; 766
-    if N &gt; 243 - Set 0 - N 7
-   if c &gt; 2
-    if Prev3 &gt; 140 - NE 0 - NW 0
-   if c &gt; 1
-    if Prev2 &gt; 100 - NW 0 - NE 0
-   if Prev &gt; 97 - NE 0 - NW 0
-  if N &gt; 243 - Set 0 - N 7
- if W &gt; 210 - Set -40
- if c &gt; 2 - W 1
- if c &gt; 1 - W 2
- - W 7
-if N &gt; 245 - Set 1
-if y &gt; 0 - N 2
-if W &gt; 236 - Set 1
-- W 1
+    if x &gt; 396 - W 1
+    if x &gt; 388 - W 2
+    if x &gt; 384 - W 6
+    if x &gt; 380 - W -6
+    if x &gt; 372 - W -2 - W -1
+  - Set 520
+
+/* Channel 2 · Grow a fir from a single seed in column 384. */
+if c &gt; 1
+  if y &gt; 0
+    if N &gt; -1
+      if N &gt; 1397 - Set 0
+      if N &gt; 999 - N 1
+      if N &gt; 6 - N -6
+      if NW-N &gt; 980 - NW -960
+      if N-NE &gt; -980
+        if NW-N &gt; 16 - NW -2
+        if N-NE &gt; -16 - Set 0 - NE -2
+      - NE -960
+    if N &gt; -2 - Set 1000 - N 1
+  if x &gt; 384 - Set 0
+  if x &gt; 383 - Set -121 - Set 0
+
+/* Channel 1 · Expand bright points into diamonds. */
+if c &gt; 0
+  if PrevAbsErr &gt; 253 - Set 9
+  if N &gt; 5 - N -1
+  if N &gt; 0
+    if NW-N &gt; -1
+      if N-NE &gt; 0 - Set 0 - N -1
+    - Set 0
+  if NW-N &gt; 5 - NW -1
+  if N-NE &gt; -6 - Set 0 - NE -1
+
+/* Channel 0 · Weighted sawtooth for snow and lights. */
+if W &gt; 240 - Set 0
+if N &gt; 210 - W -4 - Weighted 4
 </pre></details><details><summary>Entire JXL in hex</summary><pre>
- ff 0a fa 17 01 a3 03 24 08 18 10 00 20 01 0b 80
- 0b 6c b8 91 72 64 2f 9b 04 80 45 f0 d5 71 fa 07
- 29 00 c5 f0 57 f8 ba f9 e3 df 05 2a fe 81 bd f9
- 74 08 e4 35 cc 20 0a b0 3e 48 bf ac ec 10 18 fa
- cb b1 17 fd 30 5d 41 a4 08 af 0a 31 a0 c6 90 60
- 03 00 44 06 2c 01
+ ff 0a fa 17 01 15 3a 80 0e a0 03 e8 00 09 08 00
+ 06 00 01 00 e4 08 2b 89 42 b4 9c 91 e4 4a 4a 4b
+ d9 e8 88 0c 23 a2 99 c8 0a 15 ed 18 9b 31 46 29
+ c6 18 c3 bb 58 a1 84 1a 63 4c 92 11 9a ff a5 a9
+ c0 03 a8 63 f2 0b 18 00 b8 ef 06 74 b7 ff 09 10
+ 3b 10 06 9c 3c 07 a8 09 70 6b 52 db 6c 6a 02 94
+ 91 f7 df 04 50 bb 43 c0 a9 e1 6a 11 ea 04 37 f6
+ cf fc 63 16 f2 db 00 7f 52 d1 6e d1 c6 eb 92 5b
+ 04 02 04 e8 d6 7f bd 81 9b f6 a9 07 72 ff df d2
+ d7 a4 31 c5 8d e6 07 b6 85 98 e7 9d 01 4f ee 29
+ b5 5f 46 04 89 33 75 f5 44 fd 4d ef a7 b7 19 a9
+ e8 6d 1a ff af 2f a6 42 00 93 d9 2e c6 b1 c0 a8
+ ce 21 75 96 de 53 4a 10 c0 45 fe bf 82 76 42 08
+ b5 ee ce 47 da a3 1f 4c c1 bf e1 2c a9 f8 59 72
+ e7 c3 dd fb f1 11 aa 00 34 ec 47 07 a9 e3 25 a9
+ c9 18 b2 06 6c 8e 48 56 f3 9b 20 63 28 88 c5 3a
+ 63 10 bc 02 0a 81 d9 0a bc a2 5d ab de 69 3f 3b
+ e4 0f 80 05 55 e0 6e 71 52 6e 2e 1d 9d 39 ff ff
+ 57 3a 28 f7 9b b7 7d a0 6a 67 11 46 e9 31 81 08
+ b8 71 f9 18 27 8a b5 a0 0e 6c 76 69 9e 81 d2 3c
+ 9f a7 27 dd 18 72 23 76 74 4e d4 2b b9 c5 6e 21
+ 6c b1 2b 9d 0d 4c 9d 38 6e 71 e6 71 ed 2c a1 dd
+ ae f1 ce f9 7a c8 c4 f1 e8 32 55 7f 03 6a 4d c7
+ 88 10 1c 93 af b3 db 66 f9 e4 fe ac 84 5b 6c e9
+ e7 ab 43 ec 10 9c 10 3b 3a d6 ed 45 21 76 8b 55
+ df 8b 74 88 9d 41 82 da 59 3a 37 b0 8c 1e 1a 87
+ 7e e3 6c fc 9f 13 6d 3a 24 16 46 ec a8 89 87 9a
+ 75 93 a5 8b dd 62 22 cd 60 87 d8 e9 93 f3 a3 e3
+ 16 b3 86 02 92 7f be 63 9e 6b 77 c6 bb 22 db 4e
+ df 77 00 0d 45 ec 10 3b 7d 18 5d 01 7e 19 68 1f
+ 62 87 31 52 d9 33 6e de 71 dd c7 89 9d be 3b 9f
+ 23 90 3e bc 63 54 9a eb ba 2f 34 f8 a1 4b ba d2
+ 2d 34 42 8f 10 29 43 50 95 13 34 aa 2a 5d a7 b9
+ 38 a0 94 49 58 0d 8d b8 67 57 0d 30 25 92 79 e1
+ 54 3a 73 fb 19 09 59 0b 0c 04 71 8e fb 24 c0 0b
+ e0 36 72 e5 3f 15 57 9b d7 af 12 a1 e9 3e 98 04
+ 6b 10 19 b0 04 92 21 4b 30 19 b4 04 94 61 4b
+</pre></details></div></article>
+<article id="borealis">
+<a class="image" href="borealis.jxl"><picture><source type="image/jxl" srcset="borealis.jxl"><img src="borealis.png" width="960" height="608" alt="Green and violet northern lights above a full moon and tiers of snow-covered blue firs."></picture></a>
+<div class="caption">
+<div class="small line"><span>Plate 04</span><a href="#top">Index ↑</a></div>
+<h2>Boreal</h2>
+<div class="spec"><strong>668 bytes</strong> &nbsp; 960 × 608 px</div>
+<p>The two curtains of light follow the same changes of slope. Down in the forest, a counter starts over each time it meets a branch. Its first five rows hold the snow.</p>
+<div class="links"><a download href="borealis.jxl">Save JXL ↓</a><a download href="borealis.tree">Source ↓</a></div>
+<a class="preview" href="borealis.png">PNG preview · 136078 bytes</a>
+</div>
+<div class="notes">
+<details><summary>Prediction tree</summary><pre>
+/* Boreal */
+Width 960 Height 608 Bitdepth 8 HiddenChannel 4
+
+/* Channel 6 · Blue from red */
+if c &gt; 5
+  if Prev2 &gt; 254 - Set 228
+  if Prev2 &gt; 210 - Set 255
+  if Prev2 &gt; 186 - Set 244
+  if Prev2 &gt; 102 - Set 203
+  if Prev2 &gt; 101 - Set 200
+  if Prev2 &gt; 72 - Set 178
+  if Prev2 &gt; 60 - Set 135
+  if Prev2 &gt; 54 - Set 168
+  if Prev2 &gt; 51 - Set 163
+  if Prev2 &gt; 39 - Set 112
+  if Prev2 &gt; 37 - Set 131
+  if Prev2 &gt; 34 - Set 156
+  if Prev2 &gt; 33 - Set 129
+  if Prev2 &gt; 32 - Set 132
+  if Prev2 &gt; 26 - Set 88
+  if Prev2 &gt; 25 - Set 75
+  if Prev2 &gt; 23 - Set 139
+  if Prev2 &gt; 18 - Set 101
+  if Prev2 &gt; 17 - Set 66
+  if Prev2 &gt; 13 - Set 80
+  if Prev2 &gt; 7 - Set 50 - Set 44
+
+/* Channel 5 · Green from red */
+if c &gt; 4
+  if Prev1 &gt; 254 - Set 250
+  if Prev1 &gt; 210 - Set 248
+  if Prev1 &gt; 186 - Set 243
+  if Prev1 &gt; 102 - Set 254
+  if Prev1 &gt; 101 - Set 150
+  if Prev1 &gt; 72 - Set 121
+  if Prev1 &gt; 60 - Set 61
+  if Prev1 &gt; 54 - Set 217
+  if Prev1 &gt; 51 - Set 121
+  if Prev1 &gt; 39 - Set 50
+  if Prev1 &gt; 37 - Set 85
+  if Prev1 &gt; 34 - Set 174
+  if Prev1 &gt; 33 - Set 80
+  if Prev1 &gt; 32 - Set 73
+  if Prev1 &gt; 26 - Set 35
+  if Prev1 &gt; 25 - Set 31
+  if Prev1 &gt; 23 - Set 125
+  if Prev1 &gt; 18 - Set 57
+  if Prev1 &gt; 17 - Set 32
+  if Prev1 &gt; 13 - Set 41
+  if Prev1 &gt; 7 - Set 20 - Set 16
+
+/* Channel 4 · Red and palette key */
+if c &gt; 3
+  if Prev2 &gt; 1
+    if Prev1 &gt; 5
+      if Prev2 &gt; 185 - Set 14 - Set 8
+    - Set 211
+  if Prev3 &gt; 1
+    if Prev3 &gt; 86 - Set 38 - Set 52
+  if Prev4 &gt; 5000
+    if Prev4 &gt; 10400 - Set 6
+    if Prev4 &gt; 10339 - Set 102
+    if Prev4 &gt; 10284 - Set 187 - Set 255
+  if Prev4 &gt; 280 - Set 26
+  if Prev4 &gt; 244 - Set 61
+  if Prev4 &gt; 226 - Set 73
+  if Prev4 &gt; 219 - Set 33
+  if Prev4 &gt; 202 - Set 18
+  if Prev4 &gt; 150 - Set 27
+  if Prev4 &gt; 105 - Set 40
+  if Prev4 &gt; 78 - Set 34
+  if Prev4 &gt; 49 - Set 24
+  if Prev4 &gt; 28 - Set 35
+  if Prev4 &gt; 16 - Set 55
+  if Prev4 &gt; 7 - Set 103
+  if Prev4 &gt; 1 - Set 19 - Set 6
+
+/* Channel 3 · Count rows inside a bough to lay down snow. */
+if c &gt; 2
+  if Prev &gt; 1 - N 1 - Set 0
+
+/* Channel 2 · Near trees. */
+if c &gt; 1
+  if y &gt; 0
+    if N &gt; -1
+      if N &gt; 999 - N 1
+      if N &gt; 7 - N -7
+      if NW-N &gt; 980 - NW -960
+      if N-NE &gt; -980
+        if NW-N &gt; 22 - NW -3
+        if N-NE &gt; -22 - Set 0 - NE -3
+      - NE -960
+    if N &gt; -2 - Set 1000 - N 1
+  if x &gt; 941 - Set 0
+  if x &gt; 940 - Set -277
+  if x &gt; 890 - Set 0
+  if x &gt; 889 - Set -133
+  if x &gt; 742 - Set 0
+  if x &gt; 741 - Set -196
+  if x &gt; 208 - Set 0
+  if x &gt; 207 - Set -246
+  if x &gt; 122 - Set 0
+  if x &gt; 121 - Set -76
+  if x &gt; 39 - Set 0
+  if x &gt; 38 - Set -164 - Set 0
+
+/* Channel 1 · Middle distance firs. */
+if c &gt; 0
+  if y &gt; 0
+    if N &gt; -1
+      if N &gt; 999 - N 1
+      if N &gt; 11 - N -11
+      if NW-N &gt; 980 - NW -960
+      if N-NE &gt; -980
+        if NW-N &gt; 30 - NW -3
+        if N-NE &gt; -30 - Set 0 - NE -3
+      - NE -960
+    if N &gt; -2 - Set 1000 - N 1
+  if x &gt; 924 - Set 0
+  if x &gt; 923 - Set -239
+  if x &gt; 838 - Set 0
+  if x &gt; 837 - Set -184
+  if x &gt; 808 - Set 0
+  if x &gt; 807 - Set -120
+  if x &gt; 676 - Set 0
+  if x &gt; 675 - Set -226
+  if x &gt; 637 - Set 0
+  if x &gt; 636 - Set -282
+  if x &gt; 572 - Set 0
+  if x &gt; 571 - Set -333
+  if x &gt; 455 - Set 0
+  if x &gt; 454 - Set -317
+  if x &gt; 349 - Set 0
+  if x &gt; 348 - Set -239
+  if x &gt; 277 - Set 0
+  if x &gt; 276 - Set -251
+  if x &gt; 248 - Set 0
+  if x &gt; 247 - Set -142
+  if x &gt; 174 - Set 0
+  if x &gt; 173 - Set -100
+  if x &gt; 72 - Set 0
+  if x &gt; 71 - Set -182
+  if x &gt; 13 - Set 0
+  if x &gt; 12 - Set -124 - Set 0
+
+/* Channel 0 · Northern lights. Values over 5000 draw the moon starting at row 214. */
+if y &gt; 213
+  if x &gt; 548 - N -2
+  if x &gt; 379
+    if y &gt; 214
+      if y &gt; 372 - N 10
+      if y &gt; 364 - N 9
+      if y &gt; 356 - N 8
+      if y &gt; 348 - N 7
+      if y &gt; 340 - N 6
+      if y &gt; 332 - N 5
+      if y &gt; 324 - N 4
+      if y &gt; 316 - N 3
+      if y &gt; 308 - N 2
+      if y &gt; 300 - N 1
+      if y &gt; 292 - N 0
+      if y &gt; 284 - N -1
+      if y &gt; 276 - N -2
+      if y &gt; 268 - N -3
+      if y &gt; 260 - N -4
+      if y &gt; 252 - N -5
+      if y &gt; 244 - N -6
+      if y &gt; 236 - N -7
+      if y &gt; 228 - N -8
+      if y &gt; 220 - N -9 - N -10
+    if x &gt; 380
+      if x &gt; 540 - W 10
+      if x &gt; 532 - W 9
+      if x &gt; 524 - W 8
+      if x &gt; 516 - W 7
+      if x &gt; 508 - W 6
+      if x &gt; 500 - W 5
+      if x &gt; 492 - W 4
+      if x &gt; 484 - W 3
+      if x &gt; 476 - W 2
+      if x &gt; 468 - W 1
+      if x &gt; 460 - W 0
+      if x &gt; 452 - W -1
+      if x &gt; 444 - W -2
+      if x &gt; 436 - W -3
+      if x &gt; 428 - W -4
+      if x &gt; 420 - W -5
+      if x &gt; 412 - W -6
+      if x &gt; 404 - W -7
+      if x &gt; 396 - W -8
+      if x &gt; 388 - W -9 - W -10
+    - Set 10860
+  - N -2
+if y &gt; 0 - N -2
+if x &gt; 858 - W 2
+if x &gt; 789 - W 1
+if x &gt; 709 - W -1
+if x &gt; 652 - W -2
+if x &gt; 620 - W -3
+if x &gt; 594 - W -1
+if x &gt; 545 - W 1
+if x &gt; 503 - W 2
+if x &gt; 451 - W 1
+if x &gt; 428 - W -1
+if x &gt; 380 - W -2
+if x &gt; 350 - W -1
+if x &gt; 311 - W 1
+if x &gt; 265 - W 2
+if x &gt; 231 - W 1
+if x &gt; 210 - W -1
+if x &gt; 172 - W -2
+if x &gt; 135 - W -1
+if x &gt; 105 - W 1
+if x &gt; 0 - W 2 - Set 120
+</pre></details><details><summary>Entire JXL in hex</summary><pre>
+ ff 0a fa 12 e8 77 80 0a 1d 40 07 d0 01 74 80 04
+ 08 00 06 00 01 00 10 0a 2b c9 43 b4 9c 81 54 d7
+ 6d dd ca 74 34 51 d0 8a 31 c6 8b a4 49 50 34 62
+ 54 8c 31 92 31 c6 88 18 a3 a3 25 80 18 63 94 4e
+ 2a 7c ce 6c 11 e1 fd 90 45 f2 4b f9 c9 e4 ff eb
+ b8 26 f4 a4 0f 21 d1 df 16 9b 78 6d bf 3a 29 19
+ 70 11 bd 5c ae 25 cd 99 73 08 7b 53 56 60 7a c4
+ 29 57 3a 0b 44 6e 99 43 fc 4a 57 02 c3 04 d8 d2
+ a0 a8 e0 23 c6 77 7f eb d4 e0 aa 2c df 11 b7 40
+ 18 d6 3d 86 cc 6a 35 dd f0 e7 fc 79 0e eb 52 40
+ ce bc 01 24 a4 bc 0e 6d 8e 1b 9a 9b e7 54 58 50
+ 3f 2f 26 d6 ad 1a fd 61 25 85 de d1 9f f3 88 a8
+ 9b 4f 1d f6 a2 03 b5 fe e4 a2 ce de ac c4 ee fe
+ 07 8b c9 6d 81 b5 d4 f3 c4 f3 66 0e 8c 6d 0e bd
+ 7b fc c3 a8 d5 02 8b a3 48 c5 d1 b3 cf 9b 35 fb
+ 9f 43 25 a6 d1 ef a6 88 e9 04 73 9b 84 6a 41 a7
+ 5e f4 ee 8b 8e 4f 42 bc 18 1c ac b0 e4 b0 89 8e
+ b4 a4 a7 58 aa f2 6f ed fa 72 bf 3b 15 a7 7b b2
+ de 50 16 6b 8b 8d 03 47 3e 9b 72 ef 67 34 b8 40
+ 29 a4 82 53 bb 53 46 69 64 65 35 04 b0 87 ba ab
+ d2 6f 32 9e 93 69 f2 24 93 83 02 85 61 40 36 9c
+ 41 63 b3 22 a0 76 51 47 55 94 0c e3 13 d1 58 77
+ a8 de a4 ce a8 c0 f5 45 18 06 ab b2 a4 a4 fb 04
+ 02 97 2a 92 20 52 e0 c4 ba 8e 14 6a 0f 7a d4 75
+ f8 54 ac 5b 20 40 db 1f 82 f0 67 44 21 80 43 10
+ f3 4e 4f 1e 06 d2 e8 a3 94 2b d3 50 44 fc f7 d2
+ ae d8 94 76 4d e8 28 aa 0b 8b d1 d5 21 35 e6 13
+ 11 ef b1 f4 ad 4c 86 97 89 a2 37 78 1c e7 2d 98
+ b7 41 df ca e0 21 ae 0e 0f 1a 7f ec 26 2f ac 8b
+ 82 7b fa 8e 62 e3 2c 11 3e 9a 21 df 51 1d 8b 06
+ 72 7d 20 be 7d 97 72 f4 6a 96 64 ac a7 65 3a ae
+ 0a c3 02 22 98 1b b3 c9 4b 40 a2 dc 5c 53 21 8c
+ bf 7e 49 0a 44 51 47 30 de 40 d0 27 07 2e c9 ca
+ 13 11 d6 45 88 ca c1 fc 5f 9c 20 c5 95 58 c2 8d
+ 3b 97 29 0c 85 57 13 f1 05 93 33 49 21 80 bb 22
+ 31 86 a1 1e 94 77 84 49 ea e6 4b 01 5c 94 80 5a
+ 96 96 85 be a4 c7 b7 46 e7 07 77 62 15 4a 3a dc
+ 9f 67 a0 47 8a 26 3d e9 49 65 7b 1a ae 08 d8 d9
+ 40 24 73 62 9e b7 2a 75 25 83 f1 47 39 86 02 1f
+ 41 f0 90 d5 19 b9 52 a1 33 1e ac 14 b0 b6 c8 84
+ b4 5a b5 e2 12 03 78 24 04 ae df 25 58 83 c8 80
+ 25 90 0c 59 82 c9 a0 25 a0 0c 5b 02
 </pre></details></div></article>
 <article id="range">
 <a class="image" href="range.jxl"><picture><source type="image/jxl" srcset="range.jxl"><img src="range.png" width="960" height="576" alt="Three ranks of teal and apricot firs overlap a vermilion sun."></picture></a>
 <div class="caption">
-<div class="small line"><span>Plate 04</span><a href="#top">Index ↑</a></div>
+<div class="small line"><span>Plate 05</span><a href="#top">Index ↑</a></div>
 <h2>Folded Range</h2>
 <div class="spec"><strong>658 bytes</strong> &nbsp; 960 × 576 px</div>
 <p>Twenty negative numbers mark the treetops. Each counts up to −1, then becomes a trunk. As the trunk grows, it lends its height to the branches. Each diagonal step spends a little of that height.</p>
@@ -568,7 +1386,7 @@ if x &gt; 428 - W -15
 <article id="spindrift">
 <a class="image" href="spindrift.jxl"><picture><source type="image/jxl" srcset="spindrift.jxl"><img src="spindrift.png" width="896" height="640" alt="Luminous blue ridges break into a lace of foam against black."></picture></a>
 <div class="caption">
-<div class="small line"><span>Plate 05</span><a href="#top">Index ↑</a></div>
+<div class="small line"><span>Plate 06</span><a href="#top">Index ↑</a></div>
 <h2>Spindrift</h2>
 <div class="spec"><strong>67 bytes</strong> &nbsp; 896 × 640 px</div>
 <p>The top row starts with a short ramp and settles into a constant. The AvgAll predictor carries that disturbance down the image. Each time the sample above passes 233, the next prediction drops by 212.</p>
@@ -601,12 +1419,167 @@ if W &gt; 207 - Set 1 - W 1
  93 e8 de 29 8d 63 27 d1 38 4f 12 ba 05 24 44 42
  82 03 34
 </pre></details></div></article>
+<article id="loom">
+<a class="image" href="loom.jxl"><picture><source type="image/jxl" srcset="loom.jxl"><img src="loom.png" width="768" height="768" alt="A row of translucent rainbow folds crosses a band of dark diamonds."></picture></a>
+<div class="caption">
+<div class="small line"><span>Plate 07</span><a href="#top">Index ↑</a></div>
+<h2>Loom</h2>
+<div class="spec"><strong>45 bytes</strong> &nbsp; 768 × 768 px</div>
+<p>Red rises in steps of five along the top edge. Below it, the Select predictor chooses between two neighbors. Whenever red passes 150, green and blue exchange diagonals.</p>
+<div class="links"><a download href="loom.jxl">Save JXL ↓</a><a download href="loom.tree">Source ↓</a></div>
+<a class="preview" href="loom.png">PNG preview · 71873 bytes</a>
+</div>
+<div class="notes">
+<details><summary>Prediction tree</summary><pre>
+/* Loom
+   Blue and green take opposite diagonals at the same red threshold.
+   Select carries the sawtooth down until the reset wave catches it. */
+Width 768 Height 768 Bitdepth 8
+if c &gt; 1
+  if PPrev &gt; 150 - NE + 3 - NW - 2
+if c &gt; 0
+  if Prev &gt; 150 - NW + 2 - NE - 1
+if N &gt; 248 - Set 6
+if W &gt; 248 - Set 6
+if y &gt; 0 - Select + 1
+- W + 5
+</pre></details><details><summary>Entire JXL in hex</summary><pre>
+ ff 0a fa 17 01 91 08 06 01 00 84 00 4b 38 41 bc
+ 8d 5f 65 d6 d9 b3 0c 39 a2 d8 9c 3c 4b 7e 78 45
+ 40 1e 28 29 1e 9e 92 4d 58 98 0a 09 06
+</pre></details></div></article>
+<article id="counterweight">
+<a class="image" href="counterweight.jxl"><picture><source type="image/jxl" srcset="counterweight.jxl"><img src="counterweight.png" width="768" height="768" alt="Heavy black bars frame an ivory square above a red base, balanced by blue and yellow strips."></picture></a>
+<div class="caption">
+<div class="small line"><span>Plate 08</span><a href="#top">Index ↑</a></div>
+<h2>Counterweight</h2>
+<div class="spec"><strong>164 bytes</strong> &nbsp; 768 × 768 px</div>
+<p>A study after Piet Mondrian. A broad red block anchors the bottom edge. A sliver of blue at the upper right answers the tall blue panel on the left. One hidden channel divides the surface into five inks.</p>
+<div class="links"><a download href="counterweight.jxl">Save JXL ↓</a><a download href="counterweight.tree">Source ↓</a></div>
+<a class="preview" href="counterweight.png">PNG preview · 11140 bytes</a>
+</div>
+<div class="notes">
+<details><summary>Prediction tree</summary><pre>
+/* Counterweight · after Piet Mondrian */
+Width 768 Height 768 Bitdepth 8 HiddenChannel 1
+
+/* Channel 3 · Blue */
+if c &gt; 2
+  if Prev3 &gt; 3 - Set 2
+  if Prev3 &gt; 2 - Set 156
+  if Prev3 &gt; 1 - Set 22
+  if Prev3 &gt; 0 - Set 15 - Set 222
+
+/* Channel 2 · Green */
+if c &gt; 1
+  if Prev2 &gt; 3 - Set 202
+  if Prev2 &gt; 2 - Set 70
+  if Prev2 &gt; 1 - Set 34
+  if Prev2 &gt; 0 - Set 17 - Set 240
+
+/* Channel 1 · Red */
+if c &gt; 0
+  if Prev1 &gt; 3 - Set 255
+  if Prev1 &gt; 2 - Set 23
+  if Prev1 &gt; 1 - Set 228
+  if Prev1 &gt; 0 - Set 17 - Set 247
+
+/* Channel 0 · Split columns into panels. 0 ivory, 1 black, 2 red, 3 blue, 4 yellow. */
+if x &gt; 711
+  if y &gt; 695 - Set 0
+  if y &gt; 521 - Set 1
+  if y &gt; 147 - Set 4
+  if y &gt; 134 - Set 1 - Set 3
+if x &gt; 695 - Set 1
+if x &gt; 598
+  if y &gt; 695 - Set 0
+  if y &gt; 681 - Set 1
+  if y &gt; 536 - Set 0
+  if y &gt; 521 - Set 1
+  if y &gt; 147 - Set 0
+  if y &gt; 134 - Set 1 - Set 0
+if x &gt; 581 - Set 1
+if x &gt; 241
+  if y &gt; 536 - Set 2
+  if y &gt; 521 - Set 1
+  if y &gt; 147 - Set 0
+  if y &gt; 134 - Set 1 - Set 0
+if x &gt; 226 - Set 1
+if x &gt; 97
+  if y &gt; 695 - Set 0
+  if y &gt; 681 - Set 1
+  if y &gt; 397 - Set 3
+  if y &gt; 386 - Set 1
+  if y &gt; 147 - Set 0
+  if y &gt; 134 - Set 1 - Set 0
+if x &gt; 83 - Set 1
+if y &gt; 681 - Set 1
+if y &gt; 397 - Set 0
+if y &gt; 386 - Set 1
+if y &gt; 147 - Set 0
+if y &gt; 134 - Set 1 - Set 4
+</pre></details><details><summary>Entire JXL in hex</summary><pre>
+ ff 0a fa 17 01 a3 03 24 08 18 10 00 58 02 9b 0d
+ 91 08 29 88 61 44 54 54 6c 54 6c 0c 63 23 50 42
+ 11 8d 31 9a 10 ac 01 40 53 4f 97 4f a8 46 c4 4d
+ 3c e4 54 89 23 32 19 f8 e9 98 75 06 d1 d8 bf c5
+ 3a 6e c5 ba ba 75 5d 19 af d8 53 c5 a5 46 35 81
+ 68 00 2b 01 27 bf 86 67 c2 a5 71 4b 11 ab ee b8
+ 33 c1 66 48 65 04 24 5e b0 12 83 8f 20 06 62 f1
+ 8e 04 12 0c 8e 08 cd 5b 26 13 32 f1 5b 26 ea 3e
+ 83 41 29 25 95 a7 4b aa 3a ad c6 23 fb c6 1b 09
+ 82 d8 36 82 13 ff f8 89 01 ce dc 00 64 82 04 0b
+ 10 19 b0 04
+</pre></details></div></article>
+<article id="peridot">
+<a class="image" href="peridot.jxl"><picture><source type="image/jxl" srcset="peridot.jxl"><img src="peridot.png" width="768" height="768" alt="Lime facets and pink seams cut diagonally through a dark field."></picture></a>
+<div class="caption">
+<div class="small line"><span>Plate 09</span><a href="#top">Index ↑</a></div>
+<h2>Peridot</h2>
+<div class="spec"><strong>86 bytes</strong> &nbsp; 768 × 768 px</div>
+<p>Three color ramps enter from the top and both sides. A hidden counter tells each one when to turn. A reversible color transform gives the facets their acid green.</p>
+<div class="links"><a download href="peridot.jxl">Save JXL ↓</a><a download href="peridot.tree">Source ↓</a></div>
+<a class="preview" href="peridot.png">PNG preview · 494183 bytes</a>
+</div>
+<div class="notes">
+<details><summary>Prediction tree</summary><pre>
+/* Peridot
+   A clock in c0 tells three ramps when to turn. Feed fresh ramps
+   in at both edges and let the reversible color transform mix them. */
+Width 768 Height 768 Bitdepth 8 HiddenChannel 1 RCT 6
+if c &gt; 0
+ if y &gt; 0
+  if x &gt; 0
+   if x &gt; 766
+    if N &gt; 243 - Set 0 - N 7
+   if c &gt; 2
+    if Prev3 &gt; 140 - NE 0 - NW 0
+   if c &gt; 1
+    if Prev2 &gt; 100 - NW 0 - NE 0
+   if Prev &gt; 97 - NE 0 - NW 0
+  if N &gt; 243 - Set 0 - N 7
+ if W &gt; 210 - Set -40
+ if c &gt; 2 - W 1
+ if c &gt; 1 - W 2
+ - W 7
+if N &gt; 245 - Set 1
+if y &gt; 0 - N 2
+if W &gt; 236 - Set 1
+- W 1
+</pre></details><details><summary>Entire JXL in hex</summary><pre>
+ ff 0a fa 17 01 a3 03 24 08 18 10 00 20 01 0b 80
+ 0b 6c b8 91 72 64 2f 9b 04 80 45 f0 d5 71 fa 07
+ 29 00 c5 f0 57 f8 ba f9 e3 df 05 2a fe 81 bd f9
+ 74 08 e4 35 cc 20 0a b0 3e 48 bf ac ec 10 18 fa
+ cb b1 17 fd 30 5d 41 a4 08 af 0a 31 a0 c6 90 60
+ 03 00 44 06 2c 01
+</pre></details></div></article>
 </main>
 <footer>
 <h2>How it works</h2>
 <p>Each file carries a decision tree. For every sample, the decoder follows its branches, predicts a value from nearby samples, then adds an offset. The residuals are all zero. A hidden channel lets the decoder keep intermediate values, such as a distance, without displaying them.</p>
 <p>The gallery lets your browser decode the original JPEG XL files. Use the switch at the top to compare them with PNGs decoded by djxl. The download links always give you the original JPEG XL and its source.</p>
-<div class="small line"><a href="provenance.json">r8-be42e6</a><a href="https://github.com/pmarreck/jpegxl_procedural_art">GitHub</a><a href="#top">Index ↑</a></div>
+<div class="small line"><a href="provenance.json">r9-0b538e</a><a href="https://github.com/pmarreck/jpegxl_procedural_art">GitHub</a><a href="#top">Index ↑</a></div>
 </footer>
 <script>
 const formats = document.getElementById('formats')

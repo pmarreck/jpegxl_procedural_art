@@ -50,6 +50,18 @@ A byte count alone would miss the change.
   from `-44` to `-110` to lower that treetop by 66 rows. The neighboring trees
   keep their own schedules. This is a useful test of channel independence.
 
+## Reuse a channel
+
+Chromium decoded our test files with up to four hidden channels. With five
+or more it failed, even though `djxl` still decoded the files. The gallery
+checks this limit on the compiled prints with `jxlinfo`.
+
+Look at channel 2 in [Last One Home](../plates/home.tree). Once the smoke
+reaches the chimney, row 232 starts a new calculation for the roofs. Below
+the houses, row 623 starts a third one for the footprints. Red doubles as
+a palette index, so green and blue can find their colors without another
+hidden channel.
+
 ## Curate the output
 
 Change one rule at a time. Compare full decodes at the same scale, including

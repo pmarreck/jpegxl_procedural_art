@@ -1,0 +1,193 @@
+/* O Tannenbaum */
+Width 768 Height 768 Bitdepth 8 HiddenChannel 4
+
+/* Channel 6 · Blue from red */
+if c > 5
+  if Prev2 > 259 - Set 234
+  if Prev2 > 258 - Set 46
+  if Prev2 > 257 - Set 64
+  if Prev2 > 256 - Set 26
+  if Prev2 > 255 - Set 49
+  if Prev2 > 254 - Set 166
+  if Prev2 > 253 - Set 162
+  if Prev2 > 252 - Set 92
+  if Prev2 > 251 - Set 173
+  if Prev2 > 250 - Set 115
+  if Prev2 > 249 - Set 54
+  if Prev2 > 237 - Set 255
+  if Prev2 > 231 - Set 243
+  if Prev2 > 220 - Set 42
+  if Prev2 > 205 - Set 233
+  if Prev2 > 195 - Set 235
+  if Prev2 > 186 - Set 46
+  if Prev2 > 164 - Set 208
+  if Prev2 > 163 - Set 170
+  if Prev2 > 156 - Set 213
+  if Prev2 > 116 - Set 160
+  if Prev2 > 88 - Set 136
+  if Prev2 > 53 - Set 51
+  if Prev2 > 43 - Set 118
+  if Prev2 > 23 - Set 96
+  if Prev2 > 15 - Set 56
+  if Prev2 > 13 - Set 74
+  if Prev2 > 7 - Set 55 - Set 42
+
+/* Channel 5 · Green from red */
+if c > 4
+  if Prev1 > 259 - Set 255
+  if Prev1 > 258 - Set 181
+  if Prev1 > 257 - Set 102
+  if Prev1 > 256 - Set 179
+  if Prev1 > 255 - Set 52
+  if Prev1 > 254 - Set 255
+  if Prev1 > 253 - Set 254
+  if Prev1 > 252 - Set 206
+  if Prev1 > 251 - Set 249
+  if Prev1 > 250 - Set 230
+  if Prev1 > 249 - Set 73
+  if Prev1 > 237 - Set 246
+  if Prev1 > 231 - Set 247
+  if Prev1 > 220 - Set 55
+  if Prev1 > 205 - Set 223
+  if Prev1 > 195 - Set 215
+  if Prev1 > 186 - Set 24
+  if Prev1 > 164 - Set 193
+  if Prev1 > 163 - Set 220
+  if Prev1 > 156 - Set 181
+  if Prev1 > 116 - Set 134
+  if Prev1 > 88 - Set 184
+  if Prev1 > 53 - Set 38
+  if Prev1 > 43 - Set 156
+  if Prev1 > 23 - Set 128
+  if Prev1 > 15 - Set 55
+  if Prev1 > 13 - Set 98
+  if Prev1 > 7 - Set 67 - Set 22
+
+/* Channel 4 · Red and palette key */
+if c > 3
+  if y > 708 - Set 238
+  if y > 118
+    if Prev2 > 1
+      if Prev4AbsErr > 252 - Set 255
+      if Prev3 > 0
+        if Prev3 > 5 - Set 256
+        if Prev3 > 3 - Set 254 - Set 257
+      if Prev2Err > 16 - Set 232
+      if Prev2 > 800 - Set 16
+      if Prev2 > 480 - Set 164
+      if Prev2 > 366 - Set 89
+      if Prev2 > 274 - Set 44
+      if Prev2 > 176 - Set 24
+      if Prev2 > 91 - Set 14 - Set 8
+    if y > 621
+      if x > 403
+        if x > 493
+          if Prev1 > 157 - Set 238
+          if Prev1 > 113 - Set 196 - Set 157
+        if x > 410
+          if y > 697
+            if Prev1 > 157 - Set 238
+            if Prev1 > 113 - Set 196 - Set 157
+          if y > 661
+            if x > 446
+              if y > 673 - Set 187 - Set 250
+            if x > 435 - Set 253
+            if y > 673 - Set 187 - Set 250
+          if Prev1 > 157 - Set 238
+          if Prev1 > 113 - Set 196 - Set 157
+        if Prev1 > 157 - Set 238
+        if Prev1 > 113 - Set 196 - Set 157
+      if x > 354
+        if x > 396
+          if Prev1 > 157 - Set 238
+          if Prev1 > 113 - Set 196 - Set 157
+        if x > 371
+          if y > 686
+            if Prev1 > 157 - Set 238
+            if Prev1 > 113 - Set 196 - Set 157
+          - Set 54
+        if Prev1 > 157 - Set 238
+        if Prev1 > 113 - Set 196 - Set 157
+      if x > 289
+        if y > 687
+          if Prev1 > 157 - Set 238
+          if Prev1 > 113 - Set 196 - Set 157
+        if y > 625
+          if x > 325
+            if y > 637 - Set 221 - Set 258
+          if x > 314 - Set 252
+          if y > 637 - Set 221 - Set 258
+        if Prev1 > 157 - Set 238
+        if Prev1 > 113 - Set 196 - Set 157
+      if Prev1 > 157 - Set 238
+      if Prev1 > 113 - Set 196 - Set 157
+    if y > 454
+      if x > 396
+        if Prev3 > 0
+          if Prev3 > 5 - Set 117 - Set 206
+        if Prev4AbsErr > 249 - Set 165 - Set 7
+      if x > 371 - Set 54
+      if Prev3 > 0
+        if Prev3 > 5 - Set 117 - Set 206
+      if Prev4AbsErr > 249 - Set 165 - Set 7
+    if Prev3 > 0
+      if Prev3 > 5 - Set 117 - Set 206
+    if Prev4AbsErr > 249 - Set 165 - Set 7
+  if Prev1 > 65
+    if Prev3 > 0
+      if Prev3 > 5 - Set 117 - Set 206
+    if Prev4AbsErr > 249 - Set 165 - Set 7
+  if Prev1 > 53 - Set 259
+  if Prev1 > 38 - Set 251 - Set 260
+
+/* Channel 3 · Measure the star above and the shadow below. */
+if c > 2
+  if y > 620
+    if y > 686 - N 8
+    if y > 621 - N -8
+    if x > 384 - W 1
+    if x > 0 - W -1 - Set 904
+  if y > 0
+    if y > 92 - N 1
+    if y > 84 - N 2
+    if y > 80 - N 6
+    if y > 76 - N -6
+    if y > 68 - N -2 - N -1
+  if x > 0
+    if x > 396 - W 1
+    if x > 388 - W 2
+    if x > 384 - W 6
+    if x > 380 - W -6
+    if x > 372 - W -2 - W -1
+  - Set 520
+
+/* Channel 2 · Grow a fir from a single seed in column 384. */
+if c > 1
+  if y > 0
+    if N > -1
+      if N > 1397 - Set 0
+      if N > 999 - N 1
+      if N > 6 - N -6
+      if NW-N > 980 - NW -960
+      if N-NE > -980
+        if NW-N > 16 - NW -2
+        if N-NE > -16 - Set 0 - NE -2
+      - NE -960
+    if N > -2 - Set 1000 - N 1
+  if x > 384 - Set 0
+  if x > 383 - Set -121 - Set 0
+
+/* Channel 1 · Expand bright points into diamonds. */
+if c > 0
+  if PrevAbsErr > 253 - Set 9
+  if N > 5 - N -1
+  if N > 0
+    if NW-N > -1
+      if N-NE > 0 - Set 0 - N -1
+    - Set 0
+  if NW-N > 5 - NW -1
+  if N-NE > -6 - Set 0 - NE -1
+
+/* Channel 0 · Weighted sawtooth for snow and lights. */
+if W > 240 - Set 0
+if N > 210 - W -4 - Weighted 4

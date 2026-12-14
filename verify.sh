@@ -12,6 +12,9 @@ while read -r name width height bytes digest; do
   seen[$name]=1
   base="$prints/$name"
   [[ -s $base.jxl ]] || fail "Missing $name.jxl"
+  # Chromium failed native decoding on our probes with five or more hidden channels.
+  info=$(jxlinfo "$base.jxl") || fail "Cannot inspect $name"
+  [[ ! $info =~ (\+Optional){5} ]] || fail "$name exceeds four hidden channels"
   [[ $(wc -c < "$base.jxl") == "$bytes" ]] || fail "$name changed size"
   cmp "$base.tree" "$sources/$name.tree" || fail "$name source differs"
   jxl_from_tree "$base.tree" "$name.jxl" || fail "$name compilation failed"

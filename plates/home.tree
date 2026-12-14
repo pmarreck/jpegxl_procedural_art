@@ -1,0 +1,296 @@
+/* Last One Home */
+Width 768 Height 768 Bitdepth 8 HiddenChannel 4
+
+/* Channel 6 · Blue from red */
+if c > 5
+  if Prev2 > 255 - Set 50
+  if Prev2 > 254 - Set 222
+  if Prev2 > 253 - Set 114
+  if Prev2 > 236 - Set 200
+  if Prev2 > 227 - Set 195
+  if Prev2 > 205 - Set 170
+  if Prev2 > 197 - Set 41
+  if Prev2 > 188 - Set 156
+  if Prev2 > 158 - Set 98
+  if Prev2 > 150 - Set 124
+  if Prev2 > 132 - Set 58
+  if Prev2 > 120 - Set 115
+  if Prev2 > 94 - Set 48
+  if Prev2 > 48 - Set 89
+  if Prev2 > 37 - Set 44
+  if Prev2 > 35 - Set 83
+  if Prev2 > 20 - Set 56 - Set 84
+
+/* Channel 5 · Green from red */
+if c > 4
+  if Prev1 > 255 - Set 158
+  if Prev1 > 254 - Set 245
+  if Prev1 > 253 - Set 216
+  if Prev1 > 236 - Set 224
+  if Prev1 > 227 - Set 189
+  if Prev1 > 205 - Set 168
+  if Prev1 > 197 - Set 41
+  if Prev1 > 188 - Set 158
+  if Prev1 > 158 - Set 75
+  if Prev1 > 150 - Set 94
+  if Prev1 > 132 - Set 49
+  if Prev1 > 120 - Set 87
+  if Prev1 > 94 - Set 28
+  if Prev1 > 48 - Set 48
+  if Prev1 > 37 - Set 21
+  if Prev1 > 35 - Set 55
+  if Prev1 > 20 - Set 27 - Set 65
+
+/* Channel 4 · Red and palette key */
+if c > 3
+  if Prev3 > 0 - Set 255
+  if Prev4AbsErr > 248 - Set 228
+  if y > 623
+    if y > 635
+      if Prev1 > 36 - Set 255
+      if Prev1 > 24
+        if Prev2 > 14 - Set 255
+        if Prev2 > 4 - Set 228 - Set 255
+      if Prev1 > 14 - Set 255
+      if Prev1 > 2
+        if Prev2 > -4 - Set 255
+        if Prev2 > -14 - Set 228 - Set 255
+      - Set 255
+    - Set 228
+  if y > 231
+    if Prev2 > 42
+      if y > 449
+        if x > 716 - Set 133
+        if x > 710
+          if y > 590 - Set 133
+          if y > 583 - Set 255
+          if y > 505 - Set 38 - Set 133
+        if x > 675
+          if y > 590 - Set 133
+          if y > 583 - Set 255
+          if y > 577 - Set 38
+          if y > 548 - Set 256
+          if y > 543 - Set 38
+          if y > 513 - Set 254
+          if y > 505 - Set 38 - Set 133
+        if x > 669
+          if y > 590 - Set 133
+          if y > 583 - Set 255
+          if y > 505 - Set 38 - Set 133
+        if x > 634
+          if y > 590 - Set 133
+          if y > 583 - Set 255
+          if y > 577 - Set 38
+          if y > 548 - Set 256
+          if y > 543 - Set 38
+          if y > 513 - Set 254
+          if y > 505 - Set 38 - Set 133
+        if x > 628
+          if y > 590 - Set 133
+          if y > 583 - Set 255
+          if y > 505 - Set 38 - Set 133
+        if x > 557 - Set 133
+        if x > 530 - Set 95
+        if x > 516 - Set 198
+        if x > 510
+          if y > 572 - Set 198
+          if y > 565 - Set 255
+          if y > 470 - Set 38 - Set 198
+        if x > 478
+          if y > 572 - Set 198
+          if y > 565 - Set 255
+          if y > 559 - Set 38
+          if y > 521 - Set 256
+          if y > 516 - Set 38
+          if y > 478 - Set 254
+          if y > 470 - Set 38 - Set 198
+        if x > 472
+          if y > 572 - Set 198
+          if y > 565 - Set 255
+          if y > 470 - Set 38 - Set 198
+        if x > 440
+          if y > 572 - Set 198
+          if y > 565 - Set 255
+          if y > 559 - Set 38
+          if y > 521 - Set 256
+          if y > 516 - Set 38
+          if y > 478 - Set 254
+          if y > 470 - Set 38 - Set 198
+        if x > 434
+          if y > 572 - Set 198
+          if y > 565 - Set 255
+          if y > 470 - Set 38 - Set 198
+        if x > 421 - Set 198
+        if x > 355
+          if y > 613 - Set 38
+          if y > 541 - Set 16
+          if y > 506 - Set 254
+          if y > 492 - Set 16
+          if y > 483 - Set 38 - Set 198
+        if x > 342 - Set 198
+        if x > 336
+          if y > 572 - Set 198
+          if y > 565 - Set 255
+          if y > 470 - Set 38 - Set 198
+        if x > 304
+          if y > 572 - Set 198
+          if y > 565 - Set 255
+          if y > 559 - Set 38
+          if y > 521 - Set 256
+          if y > 516 - Set 38
+          if y > 478 - Set 254
+          if y > 470 - Set 38 - Set 198
+        if x > 298
+          if y > 572 - Set 198
+          if y > 565 - Set 255
+          if y > 470 - Set 38 - Set 198
+        if x > 266
+          if y > 572 - Set 198
+          if y > 565 - Set 255
+          if y > 559 - Set 38
+          if y > 521 - Set 256
+          if y > 516 - Set 38
+          if y > 478 - Set 254
+          if y > 470 - Set 38 - Set 198
+        if x > 260
+          if y > 572 - Set 198
+          if y > 565 - Set 255
+          if y > 470 - Set 38 - Set 198
+        if x > 246 - Set 198
+        if x > 227 - Set 95
+        if x > 149 - Set 36
+        if x > 143
+          if y > 572 - Set 36
+          if y > 565 - Set 255
+          if y > 470 - Set 38 - Set 36
+        if x > 104
+          if y > 572 - Set 36
+          if y > 565 - Set 255
+          if y > 559 - Set 38
+          if y > 521 - Set 256
+          if y > 516 - Set 38
+          if y > 478 - Set 254
+          if y > 470 - Set 38 - Set 36
+        if x > 98
+          if y > 572 - Set 36
+          if y > 565 - Set 255
+          if y > 470 - Set 38 - Set 36
+        if x > 59
+          if y > 572 - Set 36
+          if y > 565 - Set 255
+          if y > 559 - Set 38
+          if y > 521 - Set 256
+          if y > 516 - Set 38
+          if y > 478 - Set 254
+          if y > 470 - Set 38 - Set 36
+        if x > 53
+          if y > 572 - Set 36
+          if y > 565 - Set 255
+          if y > 470 - Set 38 - Set 36
+        - Set 36
+      if x > 557 - Set 133
+      if x > 530 - Set 95
+      if x > 422 - Set 198
+      if x > 416
+        if y > 430 - Set 198
+        if y > 423 - Set 255
+        if y > 360 - Set 38 - Set 198
+      if x > 391
+        if y > 430 - Set 198
+        if y > 423 - Set 255
+        if y > 417 - Set 38
+        if y > 395 - Set 256
+        if y > 390 - Set 38
+        if y > 368 - Set 254
+        if y > 360 - Set 38 - Set 198
+      if x > 385
+        if y > 430 - Set 198
+        if y > 423 - Set 255
+        if y > 360 - Set 38 - Set 198
+      if x > 360
+        if y > 430 - Set 198
+        if y > 423 - Set 255
+        if y > 417 - Set 38
+        if y > 395 - Set 256
+        if y > 390 - Set 38
+        if y > 368 - Set 254
+        if y > 360 - Set 38 - Set 198
+      if x > 354
+        if y > 430 - Set 198
+        if y > 423 - Set 255
+        if y > 360 - Set 38 - Set 198
+      if x > 246 - Set 198
+      if x > 227 - Set 95 - Set 36
+    if Prev2 > 26 - Set 38
+    if Prev2 > 18 - Set 228
+    if Prev2 > 0 - Set 255
+    if x > 469
+      if x > 512
+        if y > 530 - Set 255
+        if y > 335 - Set 228 - Set 159
+      if y > 240
+        if y > 250 - Set 198 - Set 38
+      - Set 255
+    if y > 530 - Set 255
+    if y > 335 - Set 228 - Set 159
+  if Prev2Abs > 19
+    if y > 206 - Set 159
+    if y > 106 - Set 49 - Set 21
+  if Prev2Abs > 11
+    if y > 117 - Set 189 - Set 121
+  if y > 64
+    if y > 153 - Set 237 - Set 206
+  - Set 151
+
+/* Channel 3 · Clock for the alternating steps. */
+if c > 2
+  if x > 0 - W 0
+  if N > 45 - Set 0 - N 1
+
+/* Channel 2 · Measure the smoke, then the roofs, then the path in three row bands. */
+if c > 1
+  if y > 622
+    if y > 745 - N 0
+    if y > 736 - NE 0
+    if y > 705 - N 0
+    if y > 697 - NE 0
+    if y > 672 - N 0
+    if y > 664 - NE 0
+    if y > 623 - N 0
+    if x > 0 - W 1 - Set -388
+  if y > 231
+    if y > 232 - N 1
+    if x > 672 - W -1
+    if x > 558 - W 1
+    if x > 557 - Set -282
+    if x > 388 - W -1
+    if x > 228 - W 1
+    if x > 227 - Set -202
+    if x > 101 - W -1
+    if x > 0 - W 1 - Set -213
+  if y > 210 - N 0
+  if y > 192 - N -1
+  if y > 173 - N -2
+  if y > 150 - N -1
+  if y > 133 - N 0
+  if y > 112 - N 1
+  if y > 89 - N 0
+  if y > 67 - N -1
+  if y > 45 - N -2
+  if y > 0 - N -1
+  if x > 0 - W 1 - Set -321
+
+/* Channel 1 · Grow diamonds around the largest prediction errors. */
+if c > 0
+  if PrevAbsErr > 253 - Set 7
+  if N > 4 - N -1
+  if N > 0
+    if NW-N > -1
+      if N-NE > 0 - Set 0 - N -1
+    - Set 0
+  if NW-N > 4 - NW -1
+  if N-NE > -5 - Set 0 - NE -1
+
+/* Channel 0 · Weighted field for snowfall. */
+if W > 240 - Set 0
+if N > 210 - W -4 - Weighted 4

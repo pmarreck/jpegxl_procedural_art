@@ -26,18 +26,30 @@ plate() {
 plate totality 'Totality' \
   'A dark disk edged in white fire casts a broken reflection across a midnight sea.' \
   'The sea begins at row 451. There the decoder stops measuring the curve of the eclipse and carries its width straight down the water. The same rule that breaks the reflection into ripples scatters stars across the sky.'
-plate loom 'Loom' \
-  'A row of translucent rainbow folds crosses a band of dark diamonds.' \
-  'Red rises in steps of five along the top edge. Below it, the Select predictor chooses between two neighbors. Whenever red passes 150, green and blue exchange diagonals.'
-plate peridot 'Peridot' \
-  'Lime facets and pink seams cut diagonally through a dark field.' \
-  'Three color ramps enter from the top and both sides. A hidden counter tells each one when to turn. A reversible color transform gives the facets their acid green.'
+plate home 'Last One Home' \
+  'Footprints lead through snow to the lit windows of a red house. Smoke curls into a plum sky.' \
+  'At row 232 the decoder trades the curl of smoke for three rooflines. At row 623 it uses the same channel again to trace the path. A counter alternates left and right footprints.'
+plate carol 'O Tannenbaum' \
+  'A Christmas tree with a sharp gold star, red and yellow lights and two gifts in the snow.' \
+  'Watch what happens to a snowflake when it lands on a branch. The decoder reads the same diamond as a point of light. A second distance field stretches the star into four long rays.'
+plate borealis 'Boreal' \
+  'Green and violet northern lights above a full moon and tiers of snow-covered blue firs.' \
+  'The two curtains of light follow the same changes of slope. Down in the forest, a counter starts over each time it meets a branch. Its first five rows hold the snow.'
 plate range 'Folded Range' \
   'Three ranks of teal and apricot firs overlap a vermilion sun.' \
   'Twenty negative numbers mark the treetops. Each counts up to −1, then becomes a trunk. As the trunk grows, it lends its height to the branches. Each diagonal step spends a little of that height.'
 plate spindrift 'Spindrift' \
   'Luminous blue ridges break into a lace of foam against black.' \
   'The top row starts with a short ramp and settles into a constant. The AvgAll predictor carries that disturbance down the image. Each time the sample above passes 233, the next prediction drops by 212.'
+plate loom 'Loom' \
+  'A row of translucent rainbow folds crosses a band of dark diamonds.' \
+  'Red rises in steps of five along the top edge. Below it, the Select predictor chooses between two neighbors. Whenever red passes 150, green and blue exchange diagonals.'
+plate counterweight 'Counterweight' \
+  'Heavy black bars frame an ivory square above a red base, balanced by blue and yellow strips.' \
+  'A study after Piet Mondrian. A broad red block anchors the bottom edge. A sliver of blue at the upper right answers the tall blue panel on the left. One hidden channel divides the surface into five inks.'
+plate peridot 'Peridot' \
+  'Lime facets and pink seams cut diagonally through a dark field.' \
+  'Three color ramps enter from the top and both sides. A hidden counter tells each one when to turn. A reversible color transform gives the facets their acid green.'
 
 files=(*.tree)
 [[ ${#files[@]} == "${#order[@]}" ]] || fail "Every print needs a caption"
@@ -49,7 +61,7 @@ cat <<HTML
 <html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Weight of Light · JPEG XL</title>
-<meta name="description" content="Five original JPEG XL prints in $total bytes. See the pictures, edit their prediction trees and inspect every byte.">
+<meta name="description" content="${#order[@]} original JPEG XL prints in $total bytes. See the pictures, edit their prediction trees and inspect every byte.">
 <meta property="og:title" content="The Weight of Light">
 <meta property="og:image" content="https://pmarreck.github.io/jpegxl_procedural_art/range.png">
 <meta property="og:image:alt" content="${descriptions[range]}">
