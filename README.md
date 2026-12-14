@@ -2,8 +2,8 @@
 
 **[Open the gallery on GitHub Pages](https://pmarreck.github.io/jpegxl_procedural_art/)**
 
-Five procedural JPEG XL prints. Together they take **1,300 bytes** and
-decode to **2,946,048 pixels**. A text file supplies each image's prediction
+Nine procedural JPEG XL prints. Together they take **3,586 bytes** and
+decode to **5,299,200 pixels**. A text file supplies each image's prediction
 rules. The only input to the viewer is a standard JPEG XL file.
 
 [![Folded Range, twenty firs beneath a vermilion sun](https://pmarreck.github.io/jpegxl_procedural_art/range.png)](https://pmarreck.github.io/jpegxl_procedural_art/#range)
@@ -13,17 +13,22 @@ rules. The only input to the viewer is a standard JPEG XL file.
 From a Git checkout with Nix and flakes enabled, run `./build` (or `nix build`).
 Open `result/index.html` in a browser. The gallery works
 offline. It asks the browser to decode each JXL directly. The format switch
-lets you compare native decoding with the PNG fallback. Each print links to a full-size PNG, the standalone JXL, and the
+lets you compare native decoding with the PNG fallback. Each print links to
+a full-size PNG, the standalone JXL, and the
 editable tree. Expand the two panels below a print to see the source and every
 byte in the JXL. The PNGs come straight from `djxl`.
 
 | Print and source | Pixels | JXL bytes | PNG bytes |
 | --- | ---: | ---: | ---: |
 | [Totality](plates/totality.tree) | 800 × 800 | 444 | 122,968 |
-| [Loom](plates/loom.tree) | 768 × 768 | 45 | 71,873 |
-| [Peridot](plates/peridot.tree) | 768 × 768 | 86 | 494,183 |
+| [Last One Home](plates/home.tree) | 768 × 768 | 863 | 58,164 |
+| [O Tannenbaum](plates/carol.tree) | 768 × 768 | 591 | 65,738 |
+| [Boreal](plates/borealis.tree) | 960 × 608 | 668 | 136,078 |
 | [Folded Range](plates/range.tree) | 960 × 576 | 658 | 134,065 |
 | [Spindrift](plates/spindrift.tree) | 896 × 640 | 67 | 463,846 |
+| [Loom](plates/loom.tree) | 768 × 768 | 45 | 71,873 |
+| [Counterweight](plates/counterweight.tree) | 768 × 768 | 164 | 11,140 |
+| [Peridot](plates/peridot.tree) | 768 × 768 | 86 | 494,183 |
 
 ## What fits in 45 bytes?
 

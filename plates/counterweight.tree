@@ -1,0 +1,58 @@
+/* Counterweight · after Piet Mondrian */
+Width 768 Height 768 Bitdepth 8 HiddenChannel 1
+
+/* Channel 3 · Blue */
+if c > 2
+  if Prev3 > 3 - Set 2
+  if Prev3 > 2 - Set 156
+  if Prev3 > 1 - Set 22
+  if Prev3 > 0 - Set 15 - Set 222
+
+/* Channel 2 · Green */
+if c > 1
+  if Prev2 > 3 - Set 202
+  if Prev2 > 2 - Set 70
+  if Prev2 > 1 - Set 34
+  if Prev2 > 0 - Set 17 - Set 240
+
+/* Channel 1 · Red */
+if c > 0
+  if Prev1 > 3 - Set 255
+  if Prev1 > 2 - Set 23
+  if Prev1 > 1 - Set 228
+  if Prev1 > 0 - Set 17 - Set 247
+
+/* Channel 0 · Split columns into panels. 0 ivory, 1 black, 2 red, 3 blue, 4 yellow. */
+if x > 711
+  if y > 695 - Set 0
+  if y > 521 - Set 1
+  if y > 147 - Set 4
+  if y > 134 - Set 1 - Set 3
+if x > 695 - Set 1
+if x > 598
+  if y > 695 - Set 0
+  if y > 681 - Set 1
+  if y > 536 - Set 0
+  if y > 521 - Set 1
+  if y > 147 - Set 0
+  if y > 134 - Set 1 - Set 0
+if x > 581 - Set 1
+if x > 241
+  if y > 536 - Set 2
+  if y > 521 - Set 1
+  if y > 147 - Set 0
+  if y > 134 - Set 1 - Set 0
+if x > 226 - Set 1
+if x > 97
+  if y > 695 - Set 0
+  if y > 681 - Set 1
+  if y > 397 - Set 3
+  if y > 386 - Set 1
+  if y > 147 - Set 0
+  if y > 134 - Set 1 - Set 0
+if x > 83 - Set 1
+if y > 681 - Set 1
+if y > 397 - Set 0
+if y > 386 - Set 1
+if y > 147 - Set 0
+if y > 134 - Set 1 - Set 4
