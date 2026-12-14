@@ -22,6 +22,10 @@ while read -r name width height bytes digest; do
   djxl --quiet --num_threads=0 "$base.jxl" "$name.png" || fail "$name preview failed"
   cmp "$base.png" "$name.png" || fail "$name preview differs"
   article=$(sed -n "/<article id=\"$name\">/,/<\\/article>/p" "$index")
+  source_tag="<source type=\"image/jxl\" srcset=\"$name.jxl\">"
+  [[ $(grep -Fc "$source_tag<img src=\"$name.png\"" "$index") == 2 ]] ||
+    fail "Missing JXL or fallback for $name in thumbnail or plate"
+  grep -Fq "$source_tag" <<< "$article" || fail "Missing JXL source in $name plate"
   grep -Fq "href=\"#$name\"" "$index" || fail "$name missing from index"
   for label in "href=\"$name.jxl\"" "href=\"$name.tree\"" "src=\"$name.png\"" \
       "$width × $height px" ">$bytes bytes<" "· $(wc -c < "$name.png") bytes"; do

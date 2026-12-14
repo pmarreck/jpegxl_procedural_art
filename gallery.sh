@@ -56,7 +56,11 @@ cat <<HTML
 <link rel="stylesheet" href="style.css">
 <body id="top">
 <header>
-<div class="small line"><span>JPEG XL &nbsp; / &nbsp; Procedural prints</span><span>Vol. 01</span></div>
+<div class="small line"><span>Procedural prints</span>
+<div id="formats" role="group" aria-label="Image format" hidden>
+<button id="jxl" type="button">JPEG XL</button><button id="png" type="button">PNG</button>
+</div></div>
+<div id="notice" role="status"></div>
 <h1>The Weight <i>of Light</i></h1>
 <p><strong>$total bytes</strong> across ${#order[@]} files. A standard decoder draws all $area pixels.</p>
 </header>
@@ -67,7 +71,7 @@ for id in "${order[@]}"; do
   ((++i))
   cat <<HTML
 <a href="#$id" style="--ratio: ${widths[$id]} / ${heights[$id]}">
-<img src="$id.png" alt="">
+<picture><source type="image/jxl" srcset="$id.jxl"><img src="$id.png" alt=""></picture>
 <span><b>0$i</b> ${titles[$id]} <em>${sizes[$id]} B</em></span></a>
 HTML
 done
@@ -81,7 +85,7 @@ for id in "${order[@]}"; do
   preview=$(wc -c < "$id.png")
   cat <<HTML
 <article id="$id">
-<a class="image" href="$id.png"><img src="$id.png" width="$w" height="$h" alt="${descriptions[$id]}"></a>
+<a class="image" href="$id.jxl"><picture><source type="image/jxl" srcset="$id.jxl"><img src="$id.png" width="$w" height="$h" alt="${descriptions[$id]}"></picture></a>
 <div class="caption">
 <div class="small line"><span>Plate 0$i</span><a href="#top">Index ↑</a></div>
 <h2>${titles[$id]}</h2>
@@ -103,7 +107,47 @@ cat <<HTML
 <footer>
 <h2>How it works</h2>
 <p>Each file carries a decision tree. For every sample, the decoder follows its branches, predicts a value from nearby samples, then adds an offset. The residuals are all zero. A hidden channel lets the decoder keep intermediate values, such as a distance, without displaying them.</p>
-<p>Open any print for its full-size PNG. The download links give you the original JPEG XL and the text that compiled into it.</p>
+<p>The gallery lets your browser decode the original JPEG XL files. Use the switch at the top to compare them with PNGs decoded by djxl. The download links always give you the original JPEG XL and its source.</p>
 <div class="small line"><a href="provenance.json">$revision</a><a href="https://github.com/pmarreck/jpegxl_procedural_art">GitHub</a><a href="#top">Index ↑</a></div>
-</footer></body></html>
+</footer>
+<script>
+const formats = document.getElementById('formats')
+const notice = document.getElementById('notice')
+const pictures = [...document.querySelectorAll('picture')]
+function selectFormat(jxl, message = '') {
+  for (const picture of pictures) {
+    const source = picture.querySelector('source')
+    const image = picture.querySelector('img')
+    source.media = jxl ? 'all' : 'not all'
+    const link = picture.closest('a.image')
+    if (link) link.href = jxl ? source.srcset : image.src
+  }
+  document.getElementById('jxl').setAttribute('aria-pressed', jxl)
+  document.getElementById('png').setAttribute('aria-pressed', !jxl)
+  notice.textContent = message
+}
+function fallback() {
+  selectFormat(false, 'This browser could not display every JPEG XL. Showing PNGs.')
+}
+for (const img of document.images) {
+  img.addEventListener('error', () => {
+    if (img.currentSrc.endsWith('.jxl')) fallback()
+  })
+}
+window.addEventListener('load', () => {
+  const images = [...document.images]
+  if (images.every(img => img.naturalWidth && img.currentSrc.endsWith('.jxl'))) selectFormat(true)
+  else fallback()
+  formats.hidden = false
+})
+formats.addEventListener('click', event => {
+  if (event.target.id === 'png') selectFormat(false)
+  if (event.target.id === 'jxl') {
+    // An explicit request tries the files even if MIME support was not advertised.
+    for (const source of document.querySelectorAll('source')) source.removeAttribute('type')
+    selectFormat(true)
+  }
+})
+</script>
+</body></html>
 HTML

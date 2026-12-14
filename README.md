@@ -12,7 +12,8 @@ rules. The only input to the viewer is a standard JPEG XL file.
 
 From a Git checkout with Nix and flakes enabled, run `./build` (or `nix build`).
 Open `result/index.html` in a browser. The gallery works
-offline. Each print links to a full-size PNG, the standalone JXL, and the
+offline. It asks the browser to decode each JXL directly. The format switch
+lets you compare native decoding with the PNG fallback. Each print links to a full-size PNG, the standalone JXL, and the
 editable tree. Expand the two panels below a print to see the source and every
 byte in the JXL. The PNGs come straight from `djxl`.
 
