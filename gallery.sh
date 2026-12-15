@@ -75,6 +75,7 @@ cat <<HTML
 <div id="notice" role="status"></div>
 <h1>The Weight <i>of Light</i></h1>
 <p><strong>$total bytes</strong> across ${#order[@]} files. A standard decoder draws all $area pixels.</p>
+<p class="studio"><a href="studio.html#loom">Open tree studio ↗</a> &nbsp; <a href="studio.html#daybreak-1">Today’s Daybreak ↗</a></p>
 </header>
 <nav aria-label="Jump to a print">
 HTML
@@ -103,7 +104,7 @@ for id in "${order[@]}"; do
 <h2>${titles[$id]}</h2>
 <div class="spec"><strong>$n bytes</strong> &nbsp; $w × $h px</div>
 <p>${captions[$id]}</p>
-<div class="links"><a download href="$id.jxl">Save JXL ↓</a><a download href="$id.tree">Source ↓</a></div>
+<div class="links"><a href="studio.html#$id">Edit tree ↗</a><a download href="$id.jxl">Save JXL ↓</a><a download href="$id.tree">Source ↓</a></div>
 <a class="preview" href="$id.png">PNG preview · $preview bytes</a>
 </div>
 <div class="notes">

@@ -42,6 +42,7 @@
             '';
           };
           tools = [ compiler pkgs.libjxl.bin ];
+          engine = import ./wasm { inherit pkgs; };
           prints = pkgs.runCommand "jxl-prints" {
             nativeBuildInputs = tools;
             sources = ./plates;
@@ -57,6 +58,9 @@
           '';
           gallery = pkgs.runCommand "the-weight-of-light" {
             inherit (provenance) revision;
+            inherit engine;
+            studio = ./studio;
+            nativeBuildInputs = [ pkgs.nodejs ];
           } ''
             mkdir "$out"
             cd "$out"
@@ -64,9 +68,11 @@
             cp ${./style.css} style.css
             echo '${builtins.toJSON provenance}' > provenance.json
             bash ${./gallery.sh} > index.html
+            bash "$studio/build.sh"
           '';
           verify = pkgs.runCommand "check-prints" {
-            nativeBuildInputs = tools;
+            studioTest = ./check-studio.cjs;
+            nativeBuildInputs = tools ++ [ pkgs.nodejs ];
             sources = ./plates;
             spec = ./expected.txt;
             prints = gallery;
@@ -74,7 +80,7 @@
             bash ${./verify.sh}
             touch "$out"
           '';
-        in { inherit compiler verify; decoder = pkgs.libjxl.bin; default = gallery; });
+        in { studio = engine; inherit compiler verify; decoder = pkgs.libjxl.bin; default = gallery; });
       checks = systems (system: { inherit (self.packages.${system}) verify; });
     };
 }

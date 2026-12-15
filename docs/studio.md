@@ -6,6 +6,30 @@ Then use it to steer other channels. Finally, read back the actual file and
 compare the image and byte cost. This exercise is a small acceptance test for
 a fresh session. It needs only this checkout, Nix and ordinary shell tools.
 
+## Read a source map
+
+In [Loom](https://pmarreck.github.io/jpegxl_procedural_art/studio.html#loom),
+select the predictor `Select` near the end of the tree. It occupies file
+bits 318 through 322, straddling bytes 39 and 40. Click bit 318 to go back
+to the predictor. Offsets start at zero and bits run low to high within
+each byte. In exported JSON, `lo` and `hi` index UTF-16 source units and
+`from` and `to` index file bits. Both end offsets are exclusive.
+
+The worker records how many bits libjxl consumes for each field while
+decoding the compiled bytes. It walks the source tree breadth first,
+checks the property, predictor and signed values against the decoder
+trace, then joins the two. Several entries can name the same source
+range. For example, a leaf implies two multiplier fields. Comments
+have no corresponding bits.
+
+In Original mode a field can consume zero new bits. ANS carries state
+across symbols. A read can refill that state for later symbols. Blue
+indicates a shared range, including the initial state or codebook when
+a field takes no new bits. The exported map records such reads with
+equal start and end offsets. The map describes reads during this decode.
+Changing a single offset can also change the tables or later bit positions.
+Prefix codes forces Huffman coding and disables LZ77 for clearer boundaries.
+
 ## Make Twill
 
 Run from the repository root. Keep experiments under the ignored `.local`

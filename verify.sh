@@ -41,3 +41,5 @@ while read -r name width height bytes digest; do
 done < "$spec"
 matches=("$sources"/*.tree)
 [[ $count -gt 0 && $count == "${#matches[@]}" ]] || fail "Check plate inventory"
+
+node "$studioTest" || fail "WASM studio checks failed"

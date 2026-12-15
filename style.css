@@ -28,7 +28,8 @@ article { border-top: 1px solid var(--edge); display: grid; grid-template-column
 .caption { align-self: center }
 .image { align-self: center; cursor: zoom-in }
 .spec { font-size: 16px }
-.links { display: flex; gap: 24px; margin: 1.5em 0 .7em }
+.links { display: flex; flex-wrap: wrap; gap: 10px 20px; margin: 1.5em 0 .7em }
+.studio, .links a:first-child { color: var(--accent); font-size: 16px }
 .preview { color: var(--quiet); font-size: 13px }
 .notes { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px }
 summary { cursor: pointer; border-top: 1px solid var(--edge); padding-top: 12px; font-size: 15px }
