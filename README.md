@@ -8,6 +8,25 @@ rules. The only input to the viewer is a standard JPEG XL file.
 
 [![Folded Range, twenty firs beneath a vermilion sun](https://pmarreck.github.io/jpegxl_procedural_art/range.png)](https://pmarreck.github.io/jpegxl_procedural_art/#range)
 
+## Edit a print
+
+Open [Tree studio](https://pmarreck.github.io/jpegxl_procedural_art/studio.html#loom)
+and change `- Select + 1` to `- Weighted + 1`. The weave changes in place.
+Select part of the tree to highlight the bytes it uses. Select hex or click
+a bit to trace it back to the source. The studio exports the tree, JXL,
+[source map](docs/studio.md#read-a-source-map) and an 8 × 10 layout proof
+with the entire file printed underneath the image in hex.
+
+[Daybreak](https://pmarreck.github.io/jpegxl_procedural_art/studio.html#daybreak-1)
+generates a mountain landscape from the current UTC date. The date picker
+lets you explore other days. The URL records the generator version and date.
+Save your tree before leaving the page to keep any edits.
+
+The studio runs the pinned C++ compiler and decoder in a Web Worker via
+Emscripten. It supports single-frame 8-bit RGB trees up to 1024 × 1024
+with up to four hidden channels, orientation and RCT. The WASM loads only
+when you open the studio. All processing stays in your browser.
+
 ## View offline
 
 From a Git checkout with Nix and flakes enabled, run `./build` (or `nix build`).
@@ -54,6 +73,10 @@ must reproduce the PNG and match the dimensions and SHA-256 of the complete
 approved RGB PPM in [expected.txt](expected.txt). The checks also cover the
 gallery inventory, labels, links and hex dumps. Inspect a new decode before
 updating its reference record. Stage new inputs so the Git-backed flake sees them.
+
+Node runs the packaged worker during verification. Both encoding modes must
+reproduce the approved pixels, and Original must reproduce each gallery JXL
+byte for byte. A pair of edits checks the map against the actual changed bits.
 
 The build was exercised on Linux amd64. The flake also evaluates for Linux
 arm64 and macOS arm64. The gallery's provenance file records the source

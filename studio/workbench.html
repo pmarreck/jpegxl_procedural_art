@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tree studio · The Weight of Light</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="studio.css">
+<body>
+<header>
+  <div class="line small"><a id="back" href="index.html">← The Weight of Light</a><span>JPEG XL / WASM</span></div>
+  <div class="tools">
+    <h1>Tree <i>studio</i></h1>
+    <select id="plate" aria-label="Starting print"></select>
+    <input id="date" type="date" aria-label="Edition date" hidden>
+    <button id="reset">Reset</button>
+    <label for="mode">Encoding</label>
+    <select id="mode"><option value="0">Original</option><option value="1">Prefix codes</option></select>
+    <button id="run">Compile ↵</button>
+  </div>
+  <div id="status" role="status">Starting the compiler…</div>
+</header>
+<main>
+<section id="edit">
+  <div class="line small"><label for="source">Prediction tree</label><a id="treeFile" download>Save tree ↓</a></div>
+  <div class="pane"><pre aria-hidden="true"></pre><textarea id="source" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"></textarea></div>
+</section>
+<section id="file">
+  <div class="line small"><label for="hex">JPEG XL · hex</label><a id="binary" download>Save JXL ↓</a></div>
+  <div class="pane"><pre aria-hidden="true"></pre><textarea id="hex" aria-label="Encoded JPEG XL in hexadecimal" readonly wrap="off" spellcheck="false"></textarea></div>
+</section>
+<section id="image">
+  <div class="line small"><span>Decode</span><span id="size"></span></div>
+  <div id="paper"><canvas width="768" height="768" aria-label="Preview decoded from the compiled JPEG XL"></canvas></div>
+  <div id="details"></div>
+</section>
+<section id="inspect">
+  <div><div class="line small"><button id="previous" aria-label="Previous byte">‹</button><span id="position">Byte</span><button id="next" aria-label="Next byte">›</button><span>Low bit first</span></div><div id="bits"></div></div>
+  <div><strong id="meaning">Explore the file</strong><div id="note">Select a rule or a range of bytes. Click an individual bit to inspect it.</div></div>
+</section>
+</main>
+<div class="exports">
+  <a id="mapFile" download>Save source map ↓</a>
+  <button id="proof" disabled>Save 8 × 10 proof ↓</button>
+  <span id="proofNote">PNG · 2400 × 3000 · Includes every JXL byte in hex</span>
+</div>
+<footer>
+<details><summary>Reading the map</summary>
+<p>Amber marks the bits read for a field. Blue marks shared data. A single byte can serve several fields. Select it to see them all, then click a bit to narrow the selection. File offsets start at zero.</p>
+<p>Original uses the gallery compiler settings. With ANS compression, the decoder carries state between fields. Some reads consume zero bits, others refill that shared state. A read is a record of what happened during decoding. Changing one number can reorganize much more of the file.</p>
+<p>Prefix codes uses Huffman codes for the tree and turns off repeated runs. This often gives a clearer map, though constant symbols can still take zero bits. Both settings draw the same picture.</p>
+</details>
+<details><summary>Editing a tree</summary>
+<p>Try Loom. Replace <code>Select</code> with <code>Weighted</code> to change the weave. Each <code>if</code> takes two rules, true first. A leaf such as <code>- W + 5</code> adds five to the sample on the left. Comments use <code>/* … */</code>.</p>
+<p>The editor accepts single 8-bit RGB images up to 1024 × 1024, four hidden channels, RCT, orientation and up to 2,047 nodes. Ctrl or ⌘ + Enter compiles immediately. Edits stay in this tab. Save the tree to keep your work.</p>
+</details>
+<a class="small" href="licenses.txt">Compiler licenses</a>
+</footer>
+<script src="prints.js"></script>
+<script src="engine.js"></script>
+<script src="daily.js"></script>
+<script src="inspect.js"></script>
+<script src="proof.js"></script>
+<script src="studio.js"></script>
+</body></html>

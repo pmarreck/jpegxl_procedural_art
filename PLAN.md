@@ -9,3 +9,8 @@
 
 - [x] Create winter, snow and Christmas prints and add the verified files to the gallery. (context: README.md, impact: 5, exposure: 5, upfront: 3, carrying: 1, id: 01a276c600c474d19c98c77d171c0aae, done: 2026-12-14T18:10:10.054688232-05:00)
 - [x] Make an original Mondrian-inspired print with an asymmetric primary-color grid. (context: README.md, impact: 5, exposure: 5, upfront: 2, carrying: 1, id: 01a276c71183745a995b376f4d321439, done: 2026-12-14T18:10:10.126917372-05:00)
+
+## Browser studio
+
+- [x] Build a browser prediction tree compiler and bidirectional bit map, verify the previews and expose it in the gallery. (impact: 10, exposure: 10, upfront: 7, carrying: 4, id: 01a27712516e7edda5882bf5d9f390bc, done: 2026-12-14T19:32:35.931320681-05:00)
+- Explore a dated print series with physical proofs and fulfillment through a separate shop. (impact: 5, exposure: 10, upfront: 6, carrying: 7, id: 01a2771251f073b8b5189a8cbbfed1ad)
